@@ -55,16 +55,52 @@ Once game is launch you can use key P to switch pause,
 Tab key will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel)
 
 Other in-game keys are:
- * Esc Quit game.
+ * Esc Quit game back to game list.
  * F3 reset
  * F4 show palette
  * F7 and Shift-F7 : load save state, then press a numeric pad number for slots.
- * Help Key display performance
+ * F10 switch Workbench Window / Fullscreen.
+ * Help Key display performance.
 
 ***
 ## Display configuration Panel
+ The first settings in Display Panel will be applied to all games:
+ * Draw Engine
+   - **CGX Direct CPU** : 
+      The cpu will copy directly pixels in memory when possible. This is the fastest choice for most video drivers, but scaling is slow.
+      If your P96 or Cybergraphcis drivers allow pixel acceleration, this may not be the best choice. 
+   - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, which apprently is not the case with P96 implementations.
+ * Screen Buffer
+ - ** Single ** Will draw directly on vidible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
+ - ** Triple Buffer CSV ** uses the official Amiga way of doing multiple asynchronous, screen synchronized, screen buffer swapping, using the wonderfull function ChangeScreenBuffer() of intuition, which was the pride of AmigaOS. Unfortunately, most P96 implementations tested will not support this.
+- ** Double Buffer SVP ** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most P96 implementations tested will also not support this.
+* On Workbench 
+   use a Workbench Windows instead of fullscreen at start. When game is running, you can switch that with F10 key.
+* Bad Frameskip
+  a Bad option that will actually slow down framerate a lot. Never use this ! Most games uses 75% of the time emulating CPU and 25% emulating screen. If you escape frames, only video emulation is passed, so the gain is ridiculous and most of the CPU emulated "creates no image", frame per second will go from 50 to 15. This is not what you want.
+
+* Per screen resolution: Screen Selection
+  screen mode is choosen automatically to fit best the game resolution, yet you can explicitly ask any mode here.
+ 
+* Full Screen
+  By default the pixels arr
+
+"Single","Triple Buffer CSB (slow if nasty driver)","Double Buffer SVP (Also slow if...)"
+
+
+Then the second part in frame will be applied for each games that fit this resolution and color mode.
+
+***
 ## Audio Configuration Panel
+
+***
 ## Controllers Panel
+
+***
 ## Miscellaneous Configuration
+
+***
 ## Best Usage and Hints
+
+***
 
