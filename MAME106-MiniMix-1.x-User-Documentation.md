@@ -1,7 +1,8 @@
 #  MAME106 MiniMix 1.x User Documentation
  A Multiple Arcade Machine Emulator, for 68060 FPU compatible Amiga classic.
 This is a fork of Mame106 from 2006, made in 2024.
-The licence is GPL. Be advised this application needs roms that are all very strictly copyrighted. 
+The licence is GPL and sources are available at https://github.com/krabobmkd/amigamame. 
+Be advised this application needs roms that are all very strictly copyrighted. 
 
  This version try to focus on speed over accuracy, which was not the case of the original 106 sources, and so a lots of modifications were and will be done. "MiniMix" also aim to focus on specific Amiga controllers integration, for up to 4 players.
  MiniMix nitegrates a special sound mixer to have nice sound even if things slow down.
