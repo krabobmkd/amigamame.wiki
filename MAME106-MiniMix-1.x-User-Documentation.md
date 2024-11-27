@@ -36,7 +36,7 @@ Be advised this application needs roms that are all very strictly copyrighted.
  This Emulator needs roms in "roms" directory. You can change the roms directory in Miscellaneous panel. 
  You have to use roms from Mame106 romset , or MameAdvance romset. 
 **Most rom archives from older MAME version will not work** This is not a good idea to install the whole romsets, as only a selection of MAME106 archives are supported, you may not need bootlegs, etc.... 
- ![Game driver list interface](guideimg/mmcontrols)
+ ![Game driver list interface](guideimg/mmdriverlist.gif)
 Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
 
  When you launch the App the first time, you have the list of all rom archives known. Press "Scan" button to search what you installed.
