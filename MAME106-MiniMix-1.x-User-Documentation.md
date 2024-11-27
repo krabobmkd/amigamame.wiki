@@ -34,7 +34,7 @@ The licence is GPL. Be advised this application needs roms that are all very str
 ## General use
  This Emulator needs roms in "roms" directory. You can change the roms directory in Miscellaneous panel. 
  You have to use roms from Mame106 romset , or MameAdvance romset. 
-**Most rom archives from older MAME version will not work ** This is not idea to install the whole romsets, only a selection of MAME106 archives are supported. 
+**Most rom archives from older MAME version will not work** This is not a good idea to install the whole romsets, as only a selection of MAME106 archives are supported, you may not need bootlegs, etc.... 
  
 Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
 
