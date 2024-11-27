@@ -5,7 +5,7 @@ The licence is GPL and sources are available at https://github.com/krabobmkd/ami
 Be advised this application needs roms that are all very strictly copyrighted. 
 
  This version try to focus on speed over accuracy, which was not the case of the original 106 sources, and so a lots of modifications were and will be done. "MiniMix" also aim to focus on specific Amiga controllers integration, for up to 4 players.
- MiniMix nitegrates a special sound mixer to have nice sound even if things slow down.
+ MiniMix integrates a special sound mixer to have nice sound even if things slow down.
 
  That said, expect around 80% of the speed on a Rpi3 pistorm. Performance differs heavily from games to games. Yet this is worked on.
 
