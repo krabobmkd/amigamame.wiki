@@ -13,24 +13,44 @@ The licence is GPL. Be advised this application needs roms that are all very str
 * [Best Usage and Hints](#best-usage-and-hints)
 
 ## Prerequesite and installation
- This need a 68060 with FPU or equivalent. In terms of speed this is more likely to need a piStorm accelerator  with a RaspberryPi3 or 4.
-the FPU has to manage the "double" format, which is not the case of the 68040 FPU. Yet, even if emu68 tells it is a 68040, double float are managed.
-(For the story, this is only because of mame's internal cycle timer which is in 10^-18 precision.)
+ This need a 68060 with Floating-Point-Unit. In terms of speed this is more likely to need a piStorm accelerator  with a RaspberryPi3 or 4.
 
- This emulator will make use of RTG Video drivers, P96 or CyberGfx. Actually, most games need more than 256 colors, so you will need this in most case. Games will 256 colors or less can use AGA screens.
+ This emulator will make use of RTG Video drivers, P96 or CyberGfx. Actually, Games with 256 colors or less can use AGA.
+ You will need an AHI Audio driver, else no sound (but will work).
 
- You will need a working AHI Audio driver installed, else no sound (but will work).
-
- You will need MUI for the interface. Yet if MUI is not found you can use command lines for help, list known archives, and start a game with the command "mame106 archive".
+ You will need MUI for the interface. If MUI is not found you can use command lines for help, list known archives, and start a game with the command "mame106 archive".
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
- This program will write many configuration files in a "user" directory. If you select the icon and go to information, to the tooltip page you can set USERDIR to any place, else it will be aside the app.
+ This program will write many configuration files in a "user" directory. If you select the icon and go to information, to the tooltip page you can set USERDIR to any place, by default it will be aside the app.
  
 ## General use
- This Emulator needs rom in "roms" directory. You can change the rom directory in Miscellaneous panel. 
+ This Emulator needs roms in "roms" directory. You can change the roms directory in Miscellaneous panel. 
+ You have to use roms from Mame106 romset , or MameAdvance romset. **Most roms from older version of Mame will not work, do not publish bugs if you are using unadapted archives.**
+ 
+This is not necessarilly a good idea to install "the whole Mame106 Romset". Only half of the original Mame106 games are supported.
+Each game have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
 
-Note anything you set in the configuration panel is saved to user/main.cfg in xml format.
- Then mame's internal 
+ When you launch the App the first time, you have the list of all rom archives known. Press "Scan" button to search what you installed.
+ Then found games are noted in bold, and the list "Show mode" will switch to "Display only found games".
+
+ Then double click a game, or select it and press "Start". 
+
+The default screen settings will try to open the best screen mode, default controls settings defines arrow key Alt/shit/Amiga keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game use Analog inputs you can use your mouse in mouse port1. 
+ ** Coins key are 5/6/7/8 in the upper row, Start button are 1/2/3/4 in the upper row, not in the numeric pad.**
+
+Your preferences are saved in file user/main.cfg in xml format. Delete this file will bring back default.
+ Mame's internal configuration system will write a xml configuration file for each game started, also in user dir. 
+
+Once game is launch you can use key P to pause or remove pause,
+Tab key will open internal preference panel. The You can change per game keys and things there. [Read controllers page about it](#Controllers-panel)
+
+Other in-game keys are:
+ * Esc Quit game.
+ * F3 reset
+ * F4 show palette
+ * Help Key display performance
+
+
 
 ## Display configuration Panel
 ## Audio Configuration Panel
