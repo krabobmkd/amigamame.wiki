@@ -90,7 +90,7 @@ Then there is the preferences applied for games that share a specific resolution
 "Single","Triple Buffer CSB (slow if nasty driver)","Double Buffer SVP (Also slow if...)"
 
 
-### Then the second part in frame will be applied for each games that fit this resolution and color mode.
+ Then the second part in frame will be applied for each games that fit this resolution and color mode.
 
 ***
 ## Audio Configuration Panel
