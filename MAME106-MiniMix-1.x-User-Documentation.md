@@ -22,6 +22,8 @@ The licence is GPL. Be advised this application needs roms that are all very str
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
 ** This program will write many configuration files in a "user" directory. If you select the icon and go to information, to the tooltip page you can set USERDIR to any place, by default it will be aside the app.**
+
+***
  
 ## General use
  This Emulator needs roms in "roms" directory. You can change the roms directory in Miscellaneous panel. 
