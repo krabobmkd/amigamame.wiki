@@ -58,7 +58,7 @@ Once game is launch you can use key P to switch pause,
 Tab key will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel)
 
 Other in-game keys are:
- * Esc Quit game back to game list.
+ * Esc Quit game back to game list. Also Quit internal tab config panel to game.
  * F3 reset
  * F4 show palette
  * F7 and Shift-F7 : load save state, then press a numeric pad number for slots.
@@ -67,6 +67,8 @@ Other in-game keys are:
 
 ***
 ## Display configuration Panel
+![The display settings panel](guideimg/mmdisplay.gif)
+
  The first settings in Display Panel will be applied to all games:
  * Draw Engine
    - **CGX Direct CPU** : 
@@ -99,6 +101,8 @@ Then there is the preferences applied for games that share a specific resolution
 
 Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
 A very configurable matrix must be used in coordination with the internal "Inputs for this game" configuration in the menu with tab key, when game is running.
+
+![Controls by default for one player](guideimg/mmcontrolsdef.gif)
      
 ### Machines and Games needing special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
