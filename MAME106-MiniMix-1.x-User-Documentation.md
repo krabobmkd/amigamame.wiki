@@ -21,7 +21,7 @@ The licence is GPL. Be advised this application needs roms that are all very str
 ## Prerequesite and installation
  This need a 68060 with Floating-Point-Unit. In terms of speed this is more likely to need a piStorm accelerator  with a RaspberryPi3 or 4.
 
- This emulator will make use of RTG Video drivers, P96 or CyberGfx. Actually, Games with 256 colors or less can use AGA.
+ This emulator will make use of RTG Video drivers. Actually, Games with 256 colors or less can use AGA.
  You will need an AHI Audio driver, else no sound (but will work).
 
  You will need MUI for the interface. If MUI is not found you can still use command lines for help, list known archives, and start a game with the command "mame106 archive".
@@ -68,19 +68,21 @@ Other in-game keys are:
  * Draw Engine
    - **CGX Direct CPU** : 
       The cpu will copy directly pixels in memory when possible. This is the fastest choice for most video drivers, but scaling is slow.
-      If your P96 or Cybergraphcis drivers allow pixel acceleration, this may not be the best choice. 
-   - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, which apprently is not the case with P96 implementations.
+      If your video drivers allow pixel acceleration, this may not be the best choice. 
+   - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, which apprently is not the case with some implementations.
  * Screen Buffer
-   - **Single ** Will draw directly on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
-   - **Triple Buffer CSV ** uses the official Amiga way of doing multiple asynchronous, screen synchronized, screen buffer swapping, using the wonderfull function ChangeScreenBuffer() of intuition, which was the pride of AmigaOS. Unfortunately, most P96 implementations tested will not support this.
-   - **Double Buffer SVP ** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most P96 implementations tested will also not support this.
+   - **Single**  Will draw directly on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
+   - **Triple Buffer CSV** uses the official Amiga way of doing multiple asynchronous, screen synchronized, screen buffer swapping, using the wonderfull function ChangeScreenBuffer() of intuition, which was the pride of AmigaOS. Unfortunately, most modern implementations tested will not support this.
+   - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * On Workbench 
    use a Workbench Windows instead of fullscreen at start. When game is running, you can switch that with F10 key.
 * Bad Frameskip
   a Bad option that will actually slow down framerate a lot. Never use this ! Most games uses 75% of the time emulating CPU and 25% emulating screen. If you escape frames, only video emulation is passed, so the gain is ridiculous and most of the CPU emulated "creates no image", frame per second will go from 50 to 15. This is not what you want.
 
-* Per screen resolution: Screen Selection
-  screen mode is choosen automatically to fit best the game resolution, yet you can explicitly ask any mode here.
+Then there is the preferences applied for games that share a specific resolution:
+* **Screen Mode Selection**
+  Screen mode is choosen automatically to fit best the game resolution, yet you can explicitly ask any mode here.
+  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs that does that. Then automatic selction should select it.
  
 * Full Screen
   By default the pixels arr
