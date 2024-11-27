@@ -5,8 +5,8 @@ The licence is GPL. Be advised this application needs roms that are all very str
 
 ## Manual
 Welcome to the `amigamame `wiki!
-* [install](Prerequesite and installation)
+* [#prerequesite-and-installation](Prerequesite and installation)
 
-### Title2
+## Prerequesite and installation
 [Second-Page](Second-Page)
  Prerequesite and installation
