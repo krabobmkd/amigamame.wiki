@@ -76,28 +76,64 @@ Other in-game keys are:
    - **Triple Buffer CSV** uses the official Amiga way of doing multiple asynchronous, screen synchronized, screen buffer swapping, using the wonderfull function ChangeScreenBuffer() of intuition, which was the pride of AmigaOS. Unfortunately, most modern implementations tested will not support this.
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * On Workbench 
-   use a Workbench Windows instead of fullscreen at start. When game is running, you can switch that with F10 key.
+   use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
 * Bad Frameskip
   a Bad option that will actually slow down framerate a lot. Never use this ! Most games uses 75% of the time emulating CPU and 25% emulating screen. If you escape frames, only video emulation is passed, so the gain is ridiculous and most of the CPU emulated "creates no image", frame per second will go from 50 to 15. This is not what you want.
 
 Then there is the preferences applied for games that share a specific resolution:
 * **Screen Mode Selection**
-  Screen mode is choosen automatically to fit best the game resolution, yet you can explicitly ask any mode here.
-  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs that does that. Then automatic selction should select it.
+  Specify explicitly Screen mode instead of using automatic choice.
+  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs. Thenautomatic selection should select it.
  
-* Full Screen
-  By default the pixels arr
-
-"Single","Triple Buffer CSB (slow if nasty driver)","Double Buffer SVP (Also slow if...)"
-
-
- Then the second part in frame will be applied for each games that fit this resolution and color mode.
+(...)
 
 ***
 ## Audio Configuration Panel
 
+(...)
+
 ***
 ## Controllers Panel
+
+Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
+A very configurable matrix must be used in coordination with the internal "Inputs for this game" configuration in the menu with tab key, when game is running.
+     
+### Machines and Games needing special controls	  
+ Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
+  some MAME games need Analog controllers:
+ * Wheel for car games uses "Analog X". (In such case, acceleration and brakes pedals also ask other Analogs inputs.
+ * Rotative pads for breakouts, (like arkanoid) uses  "Analog X"
+ * Lightguns games (opwolf/thunderbold) use  "Analog X" and "Analog Y"
+ * Some folkloric games have strange inputs:
+   - forgotten world is a very special 2 player game where each players have a joytick paired with an analog rotative pad.
+	
+  When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
+
+### Using multiple keys or inputs , for an input.
+  In a general way, the internal "inputs for this games" configuration with tab key during game allows using multiple keys, joystick or mouse, to simulate a single machine button.
+  To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left".
+ To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
+
+### The default configuration
+ On MAME106 MiniMix, By default, player1 joystick directions are redirected both to keyboard arrows and CD32 pads or joystck plugged in joyport. The 3 first buttons are redirected both to CD32 buttons red blue yellow, to keyboard Right Amiga/Alt/Shift, and to mouse buttons Left&Right.** Player1 AnalogX and Analog Y are redirected to mouse in mouse port.**
+
+ This way, without modifying any configuration, you can directly profit most games, using joyticks in joyport or mouse in mouse port.
+		
+  One or more Amiga mouse or trackballs can be used for Analog X and Analog Y.  ( So a stock Amiga classic have potentially 4 analog inputs with 2 mouses.) In that case the 2 buttons of Mouse are also used as button1 and 2.
+
+###  The "6" Amiga classic Hardware ports and possible other extensions.
+  
+  Mame106 MiniMix uses the lowlevel.library to get controller states. "Lowlevel" was introduced with AmigaOS3.1 and Amiga CD32 consoles, 
+ with the aim of helping game developpers create modern games on Amiga with modern controllers. Thus, this allows reading the 7 buttons
+ of 2 CD32 pads plugging in the DB9 mouse and joy port, as lowlevel port 1 and 2, like it would be for a CD32.
+
+###  The elusive Lowlevel Port 3 and 4, and USB extension.
+   Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
+ (some clues in the SDK indicates commodore would have prepared some CD32 joystick doubler, but it doesn't exist.)
+
+That said, Poseidon USB stack that works with Amiga classic hardware extensions patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but plugin 4 USB pads with poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4 informations as rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
+   
+### The official parallel Port 3 and 4 extension.
 
 ***
 ## Miscellaneous Configuration
