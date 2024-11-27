@@ -5,8 +5,19 @@ The licence is GPL. Be advised this application needs roms that are all very str
 
 ## Manual
 Welcome to the `amigamame `wiki!
-* [#prerequesite-and-installation](Prerequesite and installation)
+* [Prerequesite and installation](#prerequesite-and-installation])
+* [General use](#general-use)
+* [Display configuration Panel](#display-configuration-panel)
+* [Audio Configuration Panel](#audio-configuration-panel)
+* [Controllers Panel](#Controllers-panel)
+* [Miscellaneous Configuration](#miscellaneous-configuration)
+* [Best Usage and Hints](#best-usage-and-hints)
 
 ## Prerequesite and installation
-[Second-Page](Second-Page)
- Prerequesite and installation
+## General use
+## Display configuration Panel
+## Audio Configuration Panel
+## Controllers Panel
+## Miscellaneous Configuration
+## Best Usage and Hints
+
