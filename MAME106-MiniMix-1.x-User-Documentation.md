@@ -4,7 +4,7 @@ The licence is GPL and sources are available at https://github.com/krabobmkd/ami
 Be advised this application needs roms that are all very strictly copyrighted. 
 
  This version try to focus:
-- On speed over accuracy to target a Pistorm rPi3 or slower speed. A lots of modifications were and will be done.
+- On speed over accuracy to target a Pistorm rPi3 or slower speed.
 - Integration of specific Amiga controllers, for up to 4 players.
 - Integrates a special sound mixer to have nice sound even if things slow down.
 
