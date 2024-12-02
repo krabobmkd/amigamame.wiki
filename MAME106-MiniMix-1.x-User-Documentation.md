@@ -27,7 +27,7 @@ Be advised this application needs roms that are all very strictly copyrighted.
 - You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive".
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
- ** This program will write many configuration files in a "user" directory. 
+ This program will write many configuration files in a "user" directory. 
  The App's icon tooltips can handle some options, select the icon and go to information, move to the tooltip page:
  You can set USERDIR to any place, else by default it will be aside the App.
 
