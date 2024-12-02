@@ -21,7 +21,7 @@ Be advised this application needs roms that are all very strictly copyrighted.
 
 ## Prerequesite and installation
 
-- This need a 68060 with Floating-Point-Unit.
+- This need a 68060 compatible CPU with Floating-Point-Unit.
 - Most games need more than 256 colors and will need a RTG Video drivers. Games with 256 colors or less can use AGA.
 - You will need an AHI Audio driver, else games will be mute.
 - You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive".
