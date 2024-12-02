@@ -90,7 +90,7 @@ Other in-game keys are:
 Then there is the preferences applied for games that share a specific resolution:
 * **Screen Mode Selection**
   Specify explicitly Screen mode instead of using automatic choice.
-  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs. Thenautomatic selection should select it.
+  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs. Then automatic selection should select it.
  
 (...)
 
