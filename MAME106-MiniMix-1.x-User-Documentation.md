@@ -4,7 +4,7 @@ The licence is GPL and sources are available at https://github.com/krabobmkd/ami
 Be advised this application needs roms that are all very strictly copyrighted. 
 
  This version try to focus:
-- On speed over accuracy to target a Pistorm rPi3 or slower speed.
+- On speed over accuracy to target a Pistorm rPi3 speed (or slower).
 - Integration of specific Amiga controllers, for up to 4 players.
 - Integrates a special sound mixer to have nice sound even if things slow down.
 
@@ -20,22 +20,25 @@ Be advised this application needs roms that are all very strictly copyrighted.
 * [Best Usage and Hints](#best-usage-and-hints)
 
 ## Prerequesite and installation
- This need a 68060 with Floating-Point-Unit. In terms of speed this is more likely to need a piStorm accelerator  with a RaspberryPi3 or 4.
 
- This emulator will make use of RTG Video drivers. Actually, Games with 256 colors or less can use AGA.
- You will need an AHI Audio driver, else no sound (but will work).
-
- You will need MUI for the interface. If MUI is not found you can still use command lines for help, list known archives, and start a game with the command "mame106 archive".
+- This need a 68060 with Floating-Point-Unit.
+- Most games need more than 256 colors and will need a RTG Video drivers. Games with 256 colors or less can use AGA.
+- You will need an AHI Audio driver, else games will be mute.
+- You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive".
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
-** This program will write many configuration files in a "user" directory. If you select the icon and go to information, to the tooltip page you can set USERDIR to any place, by default it will be aside the app.**
+ ** This program will write many configuration files in a "user" directory. 
+ The App's icon tooltips can handle some options, select the icon and go to information, move to the tooltip page:
+ You can set USERDIR to any place, else by default it will be aside the App.
 
 ***
  
 ## General use
- This Emulator needs roms in "roms" directory. You can change the roms directory in Miscellaneous panel. 
- You have to use roms from Mame106 romset , or MameAdvance romset. 
-**Most rom archives from older MAME version will not work** This is not a good idea to install the whole romsets, as only a selection of MAME106 archives are supported, you may not need bootlegs, etc.... 
+ This Emulator needs zipped roms in "roms" directory. You can change the roms directory in Miscellaneous panel.
+
+ ** You have to use roms from Mame106 romset , or MameAdvance romset. Most rom archives from other MAME version will not work**
+
+ This is not a good idea to install the whole romsets, as only a selection of MAME106 archives are supported, you may not need bootlegs. List supported roms with Mame106 -ll.
 
  ![Game driver list interface](guideimg/mmdriverlist.gif)
 
