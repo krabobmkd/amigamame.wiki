@@ -70,6 +70,10 @@ Other in-game keys are:
 
 ***
 ## Display configuration Panel
+ First of all:
+**Don't use a "Screen Mode Promotion" tool with MAME: Each game needs a specific resolution and color depth.**
+Screen mode is choosen automatically at game start, if you wish to specify the mode you can do it once, by existing screen configuration, in that panel: each games sharing the same specs will use that mode.
+
 ![The display settings panel](guideimg/mmdisplay.gif)
 
  The first settings in Display Panel will be applied to all games:
