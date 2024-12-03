@@ -183,6 +183,7 @@ Make sure you have the latest version of P96 installed, as some issues with reso
  * Configure the resolution: Fill in the resolution details, such as width, height, and color depth (e.g., 640x480, 256 colors).
 Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueAlpha).
  * Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
+ * May have to unselect "doubleScan" if pixels too narrow.
 
 ***
 
