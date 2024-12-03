@@ -8,7 +8,7 @@ Be advised this application needs roms that are all very strictly copyrighted.
 - Integration of specific Amiga controllers, for up to 4 players.
 - Integrates a special sound mixer to have nice sound even if things slow down.
 
- That said, expect around 80% of the speed on a Rpi3 pistorm. Performance differs heavily from games to games. Yet this is worked on.
+ Expect around 80% of the speed on a Rpi3 pistorm. Performance differs heavily from games to games. Yet this is worked on.
 
 ## Manual
 * [Prerequesite and installation](#prerequesite-and-installation])
@@ -71,32 +71,31 @@ Other in-game keys are:
 ***
 ## Display configuration Panel
  First of all:
-**Don't use a "Screen Mode Promotion" tool with MAME: Each game needs a specific resolution and color depth.**
-Screen mode is choosen automatically at game start, if you wish to specify the mode you can do it once, by existing screen configuration, in that panel: each games sharing the same specs will use that mode.
+**Don't use a "Screen Mode Promotion tool": Each game needs a specific resolution and color depth.**
+Screen mode is choosen automatically at game start, else you can choose it explicitly here, each games sharing the same resolution and depth will use that mode.
 
 ![The display settings panel](guideimg/mmdisplay.gif)
 
  The first settings in Display Panel will be applied to all games:
  * Draw Engine
    - **CGX Direct CPU** : 
-      The cpu will copy directly pixels in memory when possible. This is the fastest choice for most video drivers, but scaling is slow.
-      If your video drivers allow pixel acceleration, this may not be the best choice. 
-   - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, which apprently is not the case with some implementations.
+      TDirect CPU pixel copy. This is the fastest choice for most video drivers when no scale is needed.
+   - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
-   - **Single**  Will draw directly on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
-   - **Triple Buffer CSV** uses the official Amiga way of doing multiple asynchronous, screen synchronized, screen buffer swapping, using the wonderfull function ChangeScreenBuffer() of intuition, which was the pride of AmigaOS. Unfortunately, most modern implementations tested will not support this.
+   - **Single**  Will draw on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
+   - **Triple Buffer CSV** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, most P96 implementation tested does not support this. (may evolve, I hope seriously.)
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
-* On Workbench 
+* **On Workbench **
    use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
-* Bad Frameskip
-  a Bad option that will actually slow down framerate a lot. Never use this ! Most games uses 75% of the time emulating CPU and 25% emulating screen. If you escape frames, only video emulation is passed, so the gain is ridiculous and most of the CPU emulated "creates no image", frame per second will go from 50 to 15. This is not what you want.
+* **Bad Frameskip**
+  Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
 
 Then there is the preferences applied for games that share a specific resolution:
 * **Screen Mode Selection**
   Specify explicitly Screen mode instead of using automatic choice.
-  If you have P96 drivers, it is an excellent idea to create resolutions that fits your favorite game with the P96 tool in sys:prefs. Then automatic selection should select it.
+ Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it.
  
-(...)
+ 
 
 ***
 ## Audio Configuration Panel
@@ -118,7 +117,8 @@ A very configurable matrix must be used in coordination with the internal "Input
  * Rotative pads for breakouts, (like arkanoid) uses  "Analog X"
  * Lightguns games (opwolf/thunderbold) use  "Analog X" and "Analog Y"
  * Some folkloric games have strange inputs:
-   - forgotten world is a very special 2 player game where each players have a joytick paired with an analog rotative pad.
+   - forgotten world is a very special 2 player game where each players have a joystick paired with an analog rotative pad. You may use both joystich and mouse for one player, or use internal per game configuration (Tab) to use Analog Dec X Analog Inc X as button 2 and 3 (this is the best so.
+
 	
   When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
 
@@ -142,17 +142,47 @@ A very configurable matrix must be used in coordination with the internal "Input
 
 ###  The elusive Lowlevel Port 3 and 4, and USB extension.
    Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
- (some clues in the SDK indicates commodore would have prepared some CD32 joystick doubler, but it doesn't exist.)
+ ( commodore may have prepared some CD32 joystick doubler, but it doesn't exist.)
 
-That said, Poseidon USB stack that works with Amiga classic hardware extensions patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but plugin 4 USB pads with poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4 informations as rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
+That said, Poseidon USB stack for Amiga classic patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but connecting 4 USB pads with Poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4  rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
    
 ### The official parallel Port 3 and 4 extension.
+ Commodore used to support a common format for an adapter that allows 2 additionnals Joystick in the parallel port.
+You can use them with port noted "Pr Port3" and "Pr Port4".
+Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
+ Remember You can always use MAME's internal configuration to eventually redirect both port buttons for the same player.
 
 ***
 ## Miscellaneous Configuration
 
+* **Roms Dir** you can change the directory where roms are read here. If you change this, press Scan again.
+* You can activate a **cheat file**, which is a text file with a list of hacks per games. If you select a 13Mb long file, be warned this file will be completely read each times you load a game, to just search a few lines in it. This can double the loading time. You should create a sohrt file adapted to your needs. Cheats are then activated in MAME internal menu, in the game (Tab key).
+* **Skip disclaimer**: boot directly to game at end of load. Informations are still availables in Tab key Menu. You are totally meant to read disclaimers.
+* ** Speed limit**: Allow to slow down or accelerate regarding to the speed of the original machine. Used for debug.
+* **NeoGeo Bios**: Choose roms from neogeo.zip for neogeo games. Different versions of the NeoGeo Hardware had different ROMS.
+ The third party unibios doesnt work. No idea why.
+
 ***
 ## Best Usage and Hints
+
+# Games with strange resolutions may need to create a Screen Mode.
+
+ Capcom CPS1 games (1988-1998) have a native resolution of 384x224, which is actually not far of a modern 16/9 screen ratio.
+Usually there is no standard resolution that would fit and intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution, is to create an adapted screen with the P96 tool, that intuition will be able to choose instead.
+
+ Games that usually have unadapted screens.
+ CPS1       (street fighterII,strider,3wonders)   384x224 16b
+ midTUnit   Mortal Kombat                            TODO
+
+
+Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
+
+ * Open P96Prefs: Run P96Prefs from your Workbench partition. It’s the new-style preferences editor for P96.
+
+ * Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
+ * Configure the resolution: Fill in the resolution details, such as width, height, and color depth (e.g., 640x480, 256 colors).
+Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueAlpha).
+ * Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
 
 ***
 
