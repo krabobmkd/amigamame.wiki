@@ -21,7 +21,7 @@ Best Usage and Hints:
 - This need a 68060 compatible CPU with Floating-Point-Unit.
 - Most games need more than 256 colors and will need a RTG Video drivers. Games with 256 colors or less can use AGA.
 - You will need an AHI Audio driver, else games will be mute.
-- You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive".
+- You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive". Also this App takes the best advtangages of MUI5, you can download MUI at: https://github.com/amiga-mui/muidev/releases
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
  This program will write many configuration files in a "user" directory. 
@@ -34,7 +34,6 @@ Best Usage and Hints:
  This Emulator needs zipped roms in "roms" directory. You can change the roms directory in Miscellaneous panel.
 
  ** You have to use roms from Mame106 romset , or MameAdvance romset. Most rom archives from other MAME version will not work**
-
  ![Game driver list interface](guideimg/mmdriverlist.gif)
 
 Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
@@ -171,14 +170,13 @@ Also note there are P96 versions on Aminet , and that individual Computer sells 
 
 ![Image of P96 screen mode tool](guideimg/p96prefs.png)
 
- * 1. Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
+ * 1. Create a new resolution: In the “Resolutions” section, create a new entry by dragging the “New Item” icon to the “Resolutions” area.
  * 2. Configure the resolution: Fill in the resolution details, such as width, height,.
- * 3. Add color modes: For each resolution, you must add color modes also by dragging New button, then select color mode in cycle menu. Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
+ * 3. Add color modes: For each resolution, you must add color modes also by dragging New button on the right list, then select color mode in cycle menu. Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 32 bits.You should create the 3 color Modes.
  * 4. Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
  * 5. You May have to unselect "doubleScan" if pixels are too narrow.
 
-Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
- You should create the 3 color Modes.
+ Save your settings, reboot, and you should have excellent fast fullscreen display for most games.
 
 ***
 
