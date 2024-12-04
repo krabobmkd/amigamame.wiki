@@ -130,13 +130,13 @@ A very configurable matrix must be used in coordination with the internal "Input
  with the aim of helping game developpers create modern games on Amiga with modern controllers. Thus, this allows reading the 7 buttons
  of 2 CD32 pads plugging in the DB9 mouse and joy port, as lowlevel port 1 and 2, like it would be for a CD32.
 
-###  The elusive Lowlevel Port 3 and 4, and USB extension.
+**The elusive Lowlevel Port 3 and 4, and USB extension.**
    Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
  ( commodore may have prepared some CD32 joystick doubler, but it doesn't exist.)
 
 That said, Poseidon USB stack for Amiga classic patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but connecting 4 USB pads with Poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4  rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
    
-### The official parallel Port 3 and 4 extension.
+**The official parallel Port 3 and 4 extension.**
  Commodore used to support a common format for an adapter that allows 2 additionnals Joystick in the parallel port.
 You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
@@ -155,24 +155,28 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 ***
 ## Create adapted P96 Screen Modes
 
- Games with strange resolutions may need to create a Screen Mode.
+Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the P96 tool sys:Prefs/Picasso96Mode (or P96Prefs ?), 
+Mame will then be able to choose those new modes after reboot.
 
- Capcom CPS1 games (1988-1998) have a native resolution of 384x224, which is actually not far of a modern 16/9 screen ratio.
-Usually there is no standard resolution that would fit and intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution, is to create an adapted screen with the P96 tool, that intuition will be able to choose instead.
+ Games that usually have unadapted screens and modes OK for a 16x9 screen:
 
- Games that usually have unadapted screens.
- CPS1       (street fighterII,strider,3wonders)   384x224 16b
- midTUnit   Mortal Kombat                            TODO
+ Capcom CPS1 machines (street fighterII,strider,3wonders,shoulsnghost,...) is almost 16/9. it will need **mode "384x224 HiColor".**
 
+ midTUnit (Mortal Kombat,NBA Jam) will need ** mode "456x256 HiColor"**.
+
+ Gauntlet and lots of atari games  will need  **mode "426x240 HiColor"**.
 
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
+Also note there are P96 versions on Aminet , and that individual Computer sells excellent revised versions.
 
- * Open P96Prefs: Run P96Prefs from your Workbench partition. It’s the new-style preferences editor for P96.
- * Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
- * Configure the resolution: Fill in the resolution details, such as width, height, and color depth (e.g., 640x480, 256 colors).
-Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueAlpha).
- * Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
- * May have to unselect "doubleScan" if pixels too narrow.
+ * 1. Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
+ * 2. Configure the resolution: Fill in the resolution details, such as width, height,.
+Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueColor).
+ * 3. Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
+ * 4. May have to unselect "doubleScan" if pixels are too narrow.
+
+Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
+ You should create the 3 color Modes.
 
 ***
 
