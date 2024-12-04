@@ -124,6 +124,7 @@ must be used in coordination with the internal "Inputs for this game" configurat
   To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left". To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
 
 ** The default configuration**
+
 The input configuration can look complex, but in most cases you don't have to change anything for just one player:
  On MAME106 MiniMix, By default, player1 joystick directions are redirected both to keyboard arrows and CD32 pads or joystick plugged in joyport. The 3 first buttons are redirected both to CD32 buttons red blue yellow, to keyboard Right Alt/Shift, and to mouse buttons Left&Right.** Player1 Analog X and Analog Y are redirected to mouse in mouse port.**
 
