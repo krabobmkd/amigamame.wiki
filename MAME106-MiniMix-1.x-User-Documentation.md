@@ -8,7 +8,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * Integration of specific Amiga functions, controllers, for up to 4 players.
 
  Manual:
-* [Prerequesite and installation](#prerequesite-and-installation])
+* [Prerequesite and installation](#prerequesite-and-installation)
 * [General use](#general-use)
 * [Display configuration Panel](#display-configuration-panel)
 * [Audio Configuration Panel](#audio-configuration-panel)
