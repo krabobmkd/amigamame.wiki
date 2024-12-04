@@ -159,9 +159,11 @@ Some arcade games have non-standard resolution, and none of your Screen Mode wou
 Mame will then be able to choose those new modes after reboot.
 
  Games that usually have unadapted screens and modes OK for a 16x9 screen:
- Capcom CPS1 machines (street fighterII,strider,3wonders,shoulsnghost,...) is almost 16/9.
- it will need **mode "384x224 HiColor".**
+
+ Capcom CPS1 machines (street fighterII,strider,3wonders,shoulsnghost,...) is almost 16/9. it will need **mode "384x224 HiColor".**
+
  midTUnit (Mortal Kombat,NBA Jam) will need ** mode "456x256 HiColor"**.
+
  Gauntlet and lots of atari games  will need  **mode "426x240 HiColor"**.
 
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
