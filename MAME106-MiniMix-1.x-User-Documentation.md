@@ -35,8 +35,6 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 
  ** You have to use roms from Mame106 romset , or MameAdvance romset. Most rom archives from other MAME version will not work**
 
- This is not a good idea to install the whole romsets, as only a selection of MAME106 archives are supported, you may not need bootlegs. List supported roms with Mame106 -ll.
-
  ![Game driver list interface](guideimg/mmdriverlist.gif)
 
 Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
@@ -53,9 +51,8 @@ Your panels preferences are saved in file user/main.cfg in xml format.
  Mame's internal configuration system will write a xml configuration file for each game started, also in user dir. 
 Delete these files will bring back default settings.
 
-
 Once game is launch you can use key P to switch pause,
-Tab key will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel)
+**Tab key** will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel) . We recommand you to be familiar with the internal config panel .
 
 Other in-game keys are:
  * Esc Quit game back to game list. Also Quit internal tab config panel to game.
