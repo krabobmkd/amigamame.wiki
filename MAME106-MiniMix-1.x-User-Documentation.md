@@ -154,7 +154,7 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 ## Miscellaneous Configuration
 
 * **Roms Dir** you can change the directory where roms are read here. If you change this, press Scan again.
-* You can activate a **cheat file**, which is a text file with a list of hacks per games. If you select a 13Mb long file, be warned this file will be completely read each times you load a game, to just search a few lines in it. This can double the loading time. You should create a sohrt file adapted to your needs. Cheats are then activated in MAME internal menu, in the game (Tab key).
+* You can activate a **cheat file**, which is a text file with a list of hacks per games. If you select a 13Mb long file, be warned it will be completely read each times you load a game, to just search a few lines in it. This can double the loading time. You should create a short file adapted to your needs. Cheats are then activated in MAME internal menu, in the game (Tab key).
 * **Skip disclaimer**: boot directly to game at end of load. Informations are still availables in Tab key Menu. You are totally meant to read disclaimers.
 * ** Speed limit**: Allow to slow down or accelerate regarding to the speed of the original machine. Used for debug.
 * **NeoGeo Bios**: Choose roms from neogeo.zip for neogeo games. Different versions of the NeoGeo Hardware had different ROMS.
