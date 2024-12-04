@@ -4,8 +4,8 @@ The licence is GPL,sources at https://github.com/krabobmkd/amigamame.
 **Be advised this application needs roms that are all strictly copyrighted. **
 
  This version try to focus:
-- On speed over accuracy to target a Pistorm rPi3 speed (or slower).
-- Integration of specific Amiga functions, controllers, for up to 4 players.
+* On speed over accuracy to target a Pistorm rPi3 speed (or slower).
+* Integration of specific Amiga functions, controllers, for up to 4 players.
 
  Manual:
 
