@@ -34,16 +34,17 @@ Best Usage and Hints:
  This Emulator needs zipped roms in "roms" directory. You can change the roms directory in Miscellaneous panel.
 
  ** You have to use roms from Mame106 romset , or MameAdvance romset. Most rom archives from other MAME version will not work**
+
  ![Game driver list interface](guideimg/mmdriverlist.gif)
 
 Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
 
- When you launch the App the first time, you have the list of all rom archives known. Press "Scan" button to search what you installed.
- Then found games are noted in bold, and the list "Show mode" will switch to "Display only found games".
+ When you launch the App the first time, you have the list of all rom archives known. Press "Scan" button to search what you installed:
+ then found games are noted in bold, and the list "Show mode" will switch to "Display only found games".
 
- Then double click a game, or select it and press "Start". 
+ Then double click a game, or select it and press "Start", to launch it. 
 
-The default screen settings will try to open the best screen mode, default controls settings defines arrow key Alt/shit/Amiga keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game use Analog inputs you can use your mouse in mouse port1. 
+The default screen settings will try to open the best screen mode, default controls settings defines arrow key Alt/shift keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game uses Analog inputs you can use your mouse in mouse port1. 
  ** Coins key are 5/6/7/8 in the upper row, Start button are 1/2/3/4 in the upper row, not in the numeric pad.**
 
 Your panels preferences are saved in file user/main.cfg in xml format. 
@@ -53,13 +54,15 @@ Delete these files will bring back default settings.
 Once game is launch you can use key P to switch pause,
 **Tab key** will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel) . We recommand you to be familiar with the internal config panel .
 
+![MAME internal preference panel with Tab key](guideimg/internal.gif)
+
 Other in-game keys are:
  * Esc Quit game back to game list. Also Quit internal tab config panel to game.
  * F3 reset
  * F4 show palette
  * F7 and Shift-F7 : load save state, then press a numeric pad number for slots.
  * F10 switch Workbench Window / Fullscreen.
- * Help Key display performance.
+ * Help Key displays performance.
 
 ***
 ## Display configuration Panel
@@ -88,8 +91,8 @@ Then there is the preferences applied for games that share a specific resolution
 ## Audio Configuration Panel
 
  You can enable or disable Audio, and change frequency.
- You need to install AHI an your AmigaOS.
- 22Khz gives a very good quality, but it is important that your default AHI mode is at least configured for 22Khz.
+ You need to install AHI, the "Audio Hardware Interface" on your AmigaOS.
+ 22Khz gives a very good quality, but it is important that your default AHI mode is also at least configured for 22Khz.
  If you have sound problems, use AHI configuration tool in Sys:Prefs/AHI .
 
 ***
@@ -100,10 +103,10 @@ A very configurable matrix must be used in coordination with the internal "Input
 
 ![Controls by default for one player](guideimg/mmcontrolsdef.gif)
      
-### Games needing special controls	  
+### Some Games need special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
   some MAME games need Analog controllers:
- * Wheel for car games uses "Analog X". (In such case, acceleration and brakes pedals also ask other Analogs inputs.
+ * Wheel for car games uses "Analog X 1". In such case, acceleration and brakes pedals also ask other Analogs inputs.
  * Rotative pads for breakouts, (like arkanoid) uses  "Analog X"
  * Lightguns games (opwolf/thunderbold) use  "Analog X" and "Analog Y"
  * Some folkloric games have strange inputs:
