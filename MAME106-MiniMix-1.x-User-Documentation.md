@@ -70,23 +70,17 @@ Screen mode is choosen automatically at game start, else you can choose it expli
 
  The first settings in Display Panel will be applied to all games:
  * Draw Engine
-   - **CGX Direct CPU** : 
-      TDirect CPU pixel copy. This is the fastest choice for most video drivers when no scale is needed.
+   - **CGX Direct CPU** Direct CPU pixel copy. This is the fastest choice for most video drivers when no scale is needed.
    - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
-   - **Single**  Will draw on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
+   - **Single** Will draw on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
    - **Triple Buffer CSV** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, most P96 implementation tested does not support this. (may evolve, I hope seriously.)
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
-* **On Workbench **
-   use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
-* **Bad Frameskip**
-  Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
+* **On Workbench ** Use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
+* **Bad Frameskip** Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
 
 Then there is the preferences applied for games that share a specific resolution:
-* **Screen Mode Selection**
-  Specify explicitly Screen mode instead of using automatic choice.
- Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it.
- 
+* **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it.
  
 
 ***
@@ -113,7 +107,6 @@ A very configurable matrix must be used in coordination with the internal "Input
  * Lightguns games (opwolf/thunderbold) use  "Analog X" and "Analog Y"
  * Some folkloric games have strange inputs:
    - forgotten world is a very special 2 player game where each players have a joystick paired with an analog rotative pad. You may use both joystich and mouse for one player, or use internal per game configuration (Tab) to use Analog Dec X Analog Inc X as button 2 and 3 (this is the best so.
-
 	
   When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
 
@@ -173,7 +166,6 @@ Usually there is no standard resolution that would fit and intuition will choose
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
 
  * Open P96Prefs: Run P96Prefs from your Workbench partition. It’s the new-style preferences editor for P96.
-
  * Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
  * Configure the resolution: Fill in the resolution details, such as width, height, and color depth (e.g., 640x480, 256 colors).
 Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueAlpha).
