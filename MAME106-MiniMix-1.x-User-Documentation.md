@@ -1,14 +1,13 @@
 #  MAME106 MiniMix 1.x User Documentation
- This is a fork of the Multiple Arcade Machine Emulator v106 (2006), implemented for 68060 FPU compatible Amiga, started in 2024.
-The licence is GPL,sources at https://github.com/krabobmkd/amigamame. 
-**Be advised this application needs roms that are all strictly copyrighted. **
+ This is a fork of the Multiple Arcade Machine Emulator v106, for 68060 FPU compatible Amiga, started in 2024.
+The licence is GPL, sources at https://github.com/krabobmkd/amigamame. 
+**This application needs roms that are all strictly copyrighted. **
 
  This version try to focus:
 * On speed over accuracy to target a Pistorm rPi3 speed (or slower).
 * Integration of specific Amiga functions, controllers, for up to 4 players.
 
  Manual:
-
 * [Prerequesite and installation](#prerequesite-and-installation])
 * [General use](#general-use)
 * [Display configuration Panel](#display-configuration-panel)
