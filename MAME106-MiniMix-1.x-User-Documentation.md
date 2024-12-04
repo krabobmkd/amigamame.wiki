@@ -15,6 +15,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 
 Best Usage and Hints:
 * [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
+* [Using a rotated screen for Vertical Shooters](#using-a-rotated-screen-for-vertical-shooters)
 
 ## Prerequesite and installation
 
@@ -189,7 +190,7 @@ Also note there are P96 versions on Aminet , and that individual Computer sells 
  Save your settings, reboot, and you should have excellent fast fullscreen display for most games.
 
 ***
-## Using a 90° rotated screen for Vertical Shooter
+## Using a rotated screen for Vertical Shooters
 A lot of arcade games had vertical screens, which were actually rotated CRT screens, with the Beam going left to right instead of Up to Down. This was the case for Vertical Shooters. Mame MiniMix allows you to choose any rotation in the Display Panel. With a monitor that allows rotation (like iiYama Xub), you can play Vertical shooters with a vertical screen.
 ![Using an Amiga1200 with a vertical shooter and vertical screen](guideimg/vertical.gif)
 
