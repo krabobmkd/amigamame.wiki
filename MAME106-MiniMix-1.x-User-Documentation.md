@@ -12,7 +12,9 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
-* [Best Usage and Hints](#best-usage-and-hints)
+
+Best Usage and Hints:
+* [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
 
 ## Prerequesite and installation
 
@@ -151,9 +153,9 @@ Such devices are always produced and can be found at your favorite Amiga store. 
  The third party unibios doesnt work. No idea why.
 
 ***
-## Best Usage and Hints
+## Create adapted P96 Screen Modes
 
-### Games with strange resolutions may need to create a Screen Mode.
+ Games with strange resolutions may need to create a Screen Mode.
 
  Capcom CPS1 games (1988-1998) have a native resolution of 384x224, which is actually not far of a modern 16/9 screen ratio.
 Usually there is no standard resolution that would fit and intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution, is to create an adapted screen with the P96 tool, that intuition will be able to choose instead.
