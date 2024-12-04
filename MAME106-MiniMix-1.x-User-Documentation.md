@@ -155,24 +155,26 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 ***
 ## Create adapted P96 Screen Modes
 
- Games with strange resolutions may need to create a Screen Mode.
+Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the P96 tool sys:Prefs/Picasso96Mode (or P96Prefs ?), 
+Mame will then be able to choose those new modes after reboot.
 
- Capcom CPS1 games (1988-1998) have a native resolution of 384x224, which is actually not far of a modern 16/9 screen ratio.
-Usually there is no standard resolution that would fit and intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution, is to create an adapted screen with the P96 tool, that intuition will be able to choose instead.
-
- Games that usually have unadapted screens.
- CPS1       (street fighterII,strider,3wonders)   384x224 16b
- midTUnit   Mortal Kombat                            TODO
-
+ Games that usually have unadapted screens and modes OK for a 16x9 screen:
+ Capcom CPS1 machines (street fighterII,strider,3wonders,shoulsnghost,...) is almost 16/9.
+ it will need **mode "384x224 HiColor".**
+ midTUnit (Mortal Kombat,NBA Jam) will need ** mode "456x256 HiColor"**.
+ Gauntlet and lots of atari games  will need  **mode "426x240 HiColor"**.
 
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
+Also note there are P96 versions on Aminet , and that individual Computer sells excellent revised versions.
 
- * Open P96Prefs: Run P96Prefs from your Workbench partition. It’s the new-style preferences editor for P96.
- * Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
- * Configure the resolution: Fill in the resolution details, such as width, height, and color depth (e.g., 640x480, 256 colors).
-Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueAlpha).
- * Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
- * May have to unselect "doubleScan" if pixels too narrow.
+ * 1. Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
+ * 2. Configure the resolution: Fill in the resolution details, such as width, height,.
+Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueColor).
+ * 3. Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
+ * 4. May have to unselect "doubleScan" if pixels are too narrow.
+
+Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
+ You should create the 3 color Modes.
 
 ***
 
