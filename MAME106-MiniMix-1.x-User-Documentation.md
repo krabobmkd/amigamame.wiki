@@ -115,7 +115,7 @@ must be used in coordination with the internal "Inputs for this game" configurat
  * Rotative pads for breakouts, (like arkanoid) uses  "Analog X"
  * Lightguns games (opwolf/thunderbold) use  "Analog X" and "Analog Y"
  * Some folkloric games have strange inputs:
-   - forgotten world is a very special 2 player game where each players have a joystick paired with an analog rotative pad. You may use both joystich and mouse for one player, or use internal per game configuration (Tab) to use Analog Dec X Analog Inc X as button 2 and 3 (this is what the console ports was doing.)
+   - forgotten world is a very special 2 player game where each players have a joystick paired with an analog rotative pad. You may use both joystick and mouse for one player, or use internal per game configuration (Tab) to use Analog Dec X Analog Inc X as button 2 and 3 (this is what the console ports was doing.)
 	
   When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
 
