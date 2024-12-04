@@ -99,7 +99,7 @@ A very configurable matrix must be used in coordination with the internal "Input
 
 ![Controls by default for one player](guideimg/mmcontrolsdef.gif)
      
-### Machines and Games needing special controls	  
+### Games needing special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
   some MAME games need Analog controllers:
  * Wheel for car games uses "Analog X". (In such case, acceleration and brakes pedals also ask other Analogs inputs.
@@ -110,7 +110,7 @@ A very configurable matrix must be used in coordination with the internal "Input
 	
   When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
 
-### Mapping multiple keys or Amiga inputs , to an emulated Arcade Machine input.
+### Mapping multiple keys/Mouse/Joy Buttons to a single emulated input.
   In a general way, the internal "inputs for this games" configuration with tab key during game allows using multiple keys, joystick or mouse, to simulate a single machine button.
   To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left".
  To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
