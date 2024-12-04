@@ -97,7 +97,10 @@ Then there is the preferences applied for games that share a specific resolution
 ***
 ## Audio Configuration Panel
 
-(...)
+ You can enable or disable Audio, and change frequency.
+ You need to install AHI an your AmigaOS.
+ 22Khz gives a very good quality, but it is important that your default AHI mode is at least configured for 22Khz.
+ If you have sound problems, use AHI configuration tool in Sys:Prefs/AHI .
 
 ***
 ## Controllers Panel
