@@ -130,13 +130,13 @@ A very configurable matrix must be used in coordination with the internal "Input
  with the aim of helping game developpers create modern games on Amiga with modern controllers. Thus, this allows reading the 7 buttons
  of 2 CD32 pads plugging in the DB9 mouse and joy port, as lowlevel port 1 and 2, like it would be for a CD32.
 
-###  The elusive Lowlevel Port 3 and 4, and USB extension.
+**The elusive Lowlevel Port 3 and 4, and USB extension.**
    Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
  ( commodore may have prepared some CD32 joystick doubler, but it doesn't exist.)
 
 That said, Poseidon USB stack for Amiga classic patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but connecting 4 USB pads with Poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4  rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
    
-### The official parallel Port 3 and 4 extension.
+**The official parallel Port 3 and 4 extension.**
  Commodore used to support a common format for an adapter that allows 2 additionnals Joystick in the parallel port.
 You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
