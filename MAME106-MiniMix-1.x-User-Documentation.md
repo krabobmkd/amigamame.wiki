@@ -84,7 +84,7 @@ Screen mode is choosen automatically at game start, else you can choose it expli
 * **Bad Frameskip** Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
 
 Then there is the preferences applied for games that share a specific resolution:
-* **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it.
+* **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it. Look at: [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
  
 
 ***
@@ -98,10 +98,15 @@ Then there is the preferences applied for games that share a specific resolution
 ***
 ## Controllers Panel
 
-Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
-A very configurable matrix must be used in coordination with the internal "Inputs for this game" configuration in the menu with tab key, when game is running.
+ **Bad news: Most "Mitsumi" keyboards on Amiga classics (A1200,A500, ...) have most keys "interblocking" other keys on the keyboard**. This is a hardware limitation. It is said that Amigas with other keyboard models could have many more keys tested at the same time, but it is rare. If you keep a letter key pressed on A1200, all other keys on the same rows will not be seen. That's why you can only use Keyboard for one player using arrows and alt+shift. Mame MiniMix is preconfigured for this, and a second player on keys SDFE, but it would only be for rare hardware configurations. We recommand you to use primarily a CD32 7Button pad, greatly supported. Some compatible CD32 pads are currently produced, there is something called "Boomerang B432" and other models. MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
 
 ![Controls by default for one player](guideimg/mmcontrolsdef.gif)
+
+Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
+A very configurable matrix can decide to which player and with which hardware a port will be used. It
+must be used in coordination with the internal "Inputs for this game" configuration in the game menu with tab key, when game is running.
+
+
      
 ### Some Games need special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
@@ -116,15 +121,16 @@ A very configurable matrix must be used in coordination with the internal "Input
 
 ### Mapping multiple keys/Mouse/Joy Buttons to a single emulated input.
   In a general way, the internal "inputs for this games" configuration with tab key during game allows using multiple keys, joystick or mouse, to simulate a single machine button.
-  To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left".
- To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
+  To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left". To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
 
-### The default configuration
- On MAME106 MiniMix, By default, player1 joystick directions are redirected both to keyboard arrows and CD32 pads or joystck plugged in joyport. The 3 first buttons are redirected both to CD32 buttons red blue yellow, to keyboard Right Amiga/Alt/Shift, and to mouse buttons Left&Right.** Player1 AnalogX and Analog Y are redirected to mouse in mouse port.**
+** The default configuration**
+The input configuration can look complex, but in most cases you don't have to change anything for just one player:
+ On MAME106 MiniMix, By default, player1 joystick directions are redirected both to keyboard arrows and CD32 pads or joystick plugged in joyport. The 3 first buttons are redirected both to CD32 buttons red blue yellow, to keyboard Right Alt/Shift, and to mouse buttons Left&Right.** Player1 Analog X and Analog Y are redirected to mouse in mouse port.**
 
  This way, without modifying any configuration, you can directly profit most games, using joyticks in joyport or mouse in mouse port.
+You can use mouse for Arkanoid, and use the left mouse button to shot when you get laser mode, without configuring anything.
 		
-  One or more Amiga mouse or trackballs can be used for Analog X and Analog Y.  ( So a stock Amiga classic have potentially 4 analog inputs with 2 mouses.) In that case the 2 buttons of Mouse are also used as button1 and 2.
+  One or two Amiga mouse or trackballs can be used for Analog X and Analog Y.  ( So a stock Amiga classic have potentially 4 analog inputs.) You can also play "Operation Thunderblot" with 2 players using 2 mouses , to mimic 2 lightguns.
 
 ###  The "6" Amiga classic Hardware ports and possible other extensions.
   
