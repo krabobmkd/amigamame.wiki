@@ -106,8 +106,6 @@ Then there is the preferences applied for games that share a specific resolution
 Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
 A very configurable matrix can decide to which player and with which hardware a port will be used. It
 must be used in coordination with the internal "Inputs for this game" configuration in the game menu with tab key, when game is running.
-
-
      
 ### Some Games need special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
@@ -120,9 +118,9 @@ must be used in coordination with the internal "Inputs for this game" configurat
 	
   When Analog input is needed , MAME will offer the possibility to use both a real analog device (Analog X) or just 2 keys noted (Analog Dec X, Analog Inc X)  in the internal preference. For example in car games the wheel can be moved both by mouse and joystick and keyboard arrows. 
 
-### Mapping multiple keys/Mouse/Joy Buttons to a single emulated input.
+### Mapping multiple keys or Mouse or Pad Buttons to a single emulated input.
   In a general way, the internal "inputs for this games" configuration with tab key during game allows using multiple keys, joystick or mouse, to simulate a single machine button.
-  To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or anywhat, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left". To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
+  To change which "OR" list of input is used to manage a simulated input, select an entry and press enter, then type your key or joy button or any-what, then press enter again, choose another key, it will be added with a "OR", displaying things like : "R or H or Joypad Left". To erase all keys for an entry , press enter 3 times fast, the entry will be empty: then you can remake your list.
 
 ** The default configuration**
 
@@ -134,7 +132,7 @@ You can use mouse for Arkanoid, and use the left mouse button to shot when you g
 		
   One or two Amiga mouse or trackballs can be used for Analog X and Analog Y.  ( So a stock Amiga classic have potentially 4 analog inputs.) You can also play "Operation Thunderblot" with 2 players using 2 mouses , to mimic 2 lightguns.
 
-###  The "6" Amiga classic Hardware ports and possible other extensions.
+###  The 6 Amiga classic Hardware ports and possible other extensions
   
   Mame106 MiniMix uses the lowlevel.library to get controller states. "Lowlevel" was introduced with AmigaOS3.1 and Amiga CD32 consoles, 
  with the aim of helping game developpers create modern games on Amiga with modern controllers. Thus, this allows reading the 7 buttons
@@ -144,7 +142,7 @@ You can use mouse for Arkanoid, and use the left mouse button to shot when you g
    Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
  ( commodore may have prepared some CD32 joystick doubler, but it doesn't exist.)
 
-That said, Poseidon USB stack for Amiga classic patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but connecting 4 USB pads with Poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4  rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
+That said, Poseidon USB stack for Amiga classic patches lowlevel to redirect standard USB pads as CD32 lowlevel pads. It is untested, but connecting 4 USB pads with Poseidon may use the 4 lowlevel ports. In a general way, Anything that patch Lowlevel to send port3 and port4 rawkeys will be be able to be used by MAME Minimix as CD32 pads with 7 buttons. 
    
 **The official parallel Port 3 and 4 extension.**
  Commodore used to support a common format for an adapter that allows 2 additionnals Joystick in the parallel port.
