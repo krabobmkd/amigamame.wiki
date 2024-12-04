@@ -169,11 +169,13 @@ Mame will then be able to choose those new modes after reboot.
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
 Also note there are P96 versions on Aminet , and that individual Computer sells excellent revised versions.
 
+![Image of P96 screen mode tool](guideimg/p96prefs.png)
+
  * 1. Create a new resolution: In the “Resolutions” section, create a new entry by clicking the “New” button or by dragging the “New Item” icon to the “Resolutions” area.
  * 2. Configure the resolution: Fill in the resolution details, such as width, height,.
-Add color modes: For each resolution, you can add color modes (e.g., 256 colors, HiColor, TrueColor).
- * 3. Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
- * 4. May have to unselect "doubleScan" if pixels are too narrow.
+ * 3. Add color modes: For each resolution, you must add color modes also by dragging New button, then select color mode in cycle menu. Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
+ * 4. Test the resolution: Once you’ve created and configured the new resolution, press the “Test” button to see the result on your HDMI output.
+ * 5. You May have to unselect "doubleScan" if pixels are too narrow.
 
 Note 256 colors correspond to 8bit Mame screens, HiColor to 15 or 16Bit, TrueColor to 24/32 bits.
  You should create the 3 color Modes.
