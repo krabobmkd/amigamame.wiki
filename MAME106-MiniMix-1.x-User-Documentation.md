@@ -88,6 +88,12 @@ Screen mode is choosen automatically at game start, else you can choose it expli
 Then there is the preferences applied for games that share a specific resolution:
 * **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it. Look at: [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
  
+ A last word about Arcade Video systems and their integration in AmigaOS through MAME:
+Since 1985, the Amiga provided a top of the line video signal and apart all novelty that Amiga 1.3 and the Denise Chip brought, there was already a rich set of functions to manage all the new video standards of the times, for any screen format. When doing the code to transcript resolutions, frame rate, color modes, vertical synch, I was surprised to find out that not only the AmigaOS already had the function to do the same, but also the same code would do it on the original chip signal or modern HDMI signals, using extensions. Having the possibility to emulate those machines on Amiga allows to recreate the same analog video signal as the Original. Few machines can do that actually. 
+
+...
+
+... ( to be perfectly honest, a PC can't, but the raspberry Pi has a PAL/NTSC capable analog video output hidden in the audio synch, ... that even can be genlocked with an Amiga, but that's another story. )
 
 ***
 ## Audio Configuration Panel
