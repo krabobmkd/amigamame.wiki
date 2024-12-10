@@ -20,7 +20,7 @@ Best Usage and Hints:
 ## Prerequesite and installation
 
 - This need a 68060 compatible CPU with Floating-Point-Unit.
-- You need a RTG dtriver (P96 or CGX) for best display. Since version R1, AGA can remap any color mode to 256c 8bit screens.
+- You need a RTG dtriver (P96 or CGX) for better display. Since version R1, AGA can remap any color mode to 256c 8bit screens.
 - You will need an AHI Audio driver, else games will be mute. (This is a free and very usefull)
 - You will need MUI for the interface. If MUI is not found you can still use command line with  "Mame106 archive". Also this App takes the best advantages of MUI5, you can download it at: https://github.com/amiga-mui/muidev/releases
 
@@ -45,7 +45,7 @@ Each games have a 8 characters name that identify their archive. a lot of games 
 
  Then double click a game, or select it and press "Start", to launch it. 
 
-The default screen settings will try to open the best screen mode, default controls settings defines arrow key Alt/shift keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game uses Analog inputs you can use your mouse in mouse port1. 
+The default screen settings will try to open the best screen mode, default input controls settings defines arrow key Alt/shift keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game uses Analog inputs you can use your mouse in mouse port1. 
  ** Coins key are 5/6/7/8 in the upper row, Start button are 1/2/3/4 in the upper row, not in the numeric pad.**
 
 Your panels preferences are saved in file user/main.cfg in xml format. 
@@ -53,7 +53,7 @@ Your panels preferences are saved in file user/main.cfg in xml format.
 Delete these files will bring back default settings.
 
 Once game is launch you can use key P to switch pause,
-**Tab key** will open MAME's internal preference panel. The You can change keys attributions and things there. [Read controllers page about it](#controllers-panel) . We recommand you to be familiar with the internal config panel .
+**Tab key** will open MAME's internal preference panel. Then You can change keys attributions and things there. [Read controllers page about it](#controllers-panel) . We recommand you to be familiar with the internal config panel and keyboard shortcuts.
 
 ![MAME internal preference panel with Tab key](guideimg/internal.gif)
 
@@ -78,8 +78,9 @@ Screen mode is choosen automatically at game start, else you can choose it expli
    - **CGX Direct CPU** Direct CPU pixel copy. This is the fastest choice for most video drivers when no scale is needed.
    - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
-   - **Single** Will draw on visible video memory, which does horizontal lines glitches. Yet your fastest option for current drivers.
-   - **Triple Buffer CSV** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, most P96 implementation tested does not support this. (may evolve, I hope seriously.)
+   - **Single** Will draw on visible video memory, which can do horizontal lines glitches when fast. Yet your fastest option for current drivers.
+   - **Triple Buffer CSV** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 implementation occurs huge cpu slowdown (may evolve, I hope seriously.) If you only have only AGA this is your best choice.  Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz.When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (which is actually what was happening on the european versions of japanese games). European AGA users with compatible monitors may enable the system NTSC driver for this purpose: a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen list. 
+
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * **On Workbench ** Use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
 * **Bad Frameskip** Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
