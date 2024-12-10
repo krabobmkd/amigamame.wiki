@@ -20,14 +20,14 @@ Best Usage and Hints:
 ## Prerequesite and installation
 
 - This need a 68060 compatible CPU with Floating-Point-Unit.
-- Most games need more than 256 colors and will need a RTG Video drivers. Games with 256 colors or less can use AGA.
-- You will need an AHI Audio driver, else games will be mute.
-- You will need MUI for the interface. If MUI is not found you can still use command line with  "mame106 archive". Also this App takes the best advtangages of MUI5, you can download MUI at: https://github.com/amiga-mui/muidev/releases
+- You need a RTG dtriver (P96 or CGX) for best display. Since version R1, AGA can remap any color mode to 256c 8bit screens.
+- You will need an AHI Audio driver, else games will be mute. (This is a free and very usefull)
+- You will need MUI for the interface. If MUI is not found you can still use command line with  "Mame106 archive". Also this App takes the best advantages of MUI5, you can download it at: https://github.com/amiga-mui/muidev/releases
 
  To install, just copy the directory. The main executable will search its ressource around him by default. 
- This program will write many configuration files in a "user" directory. 
+ This program will write and read many configuration files in a "user" directory. 
  The App's icon tooltips can handle some options, select the icon and go to information, move to the tooltip page:
- You can set USERDIR to any place, else by default it will be aside the App.
+ You can set USERDIR=mypath to any place, else by default it will be aside the App (PROGDIR:user).
 
 ***
  
@@ -95,6 +95,10 @@ Then there is the preferences applied for games that share a specific resolution
  You need to install AHI, the "Audio Hardware Interface" on your AmigaOS.
  22Khz gives a very good quality, but it is important that your default AHI mode is also at least configured for 22Khz.
  If you have sound problems, use AHI configuration tool in Sys:Prefs/AHI .
+
+** Allow Extra Sample**
+A few early games sound emulation can use a base of sound samples (basically QBert , dkong,...). If you want QBert to talk you need to enable that, and install a qbert.zip containing wav file in a samples directory. Watch out: roms/qbert.zip and samples/qbert.zip are two different files, and you can **NOT** use the same directory for roms and samples.
+ You can change the samples path in Misc panel.
 
 ***
 ## Controllers Panel
