@@ -79,7 +79,7 @@ Screen mode is choosen automatically at game start, else you can choose it expli
    - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
    - **Single** Will draw on visible video memory, which can do horizontal lines glitches when fast. Yet your fastest option for current drivers.
-   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 implementation occurs huge cpu slowdown (may evolve, I hope seriously.) If you use only AGA this is your best choice. Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz.When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (which is actually what was happening when japanese were adapting their consoles for european TVs in the 80's). European AGA users with compatible monitors may enable the system NTSC driver for this purpose: a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen mode requester list. Also configure a bit of Overscan in Sys:Prefs to reach a resolution of 320x224 60Hz, which was very common for arcade game.
+   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 driver implementation occurs huge cpu slowdown (it may evolve, I hope seriously.) If you use only AGA this is your best choice. Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz.When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (exactly like when japanese were adapting their consoles for european TVs in the 80's, we used to play games at 83% speed.). European AGA users with compatible monitors may enable the AmigaOS NTSC driver for this purpose: even a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen mode requester. Also configure a bit of Overscan in Sys:Prefs to reach a resolution of 320x224 60Hz, which was very common for arcade game.
 
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * **On Workbench ** Use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
@@ -88,9 +88,6 @@ Screen mode is choosen automatically at game start, else you can choose it expli
 Then there is the preferences applied for games that share a specific resolution:
 * **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it. Look at: [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
  
- A last word about Arcade Video systems and their integration in AmigaOS through MAME:
-Since 1985, the Amiga provided a top of the line video signal and apart all novelty that Amiga 1.3 and the Denise Chip brought, there was already a rich set of functions to manage all the new video standards of the times, for any screen format. When doing the code to transcript resolutions, frame rate, color modes, vertical synch, I was surprised to find out that not only the AmigaOS already had the function to do the same, but also the same code would do it on the original chip signal or modern HDMI signals, using extensions. Having the possibility to emulate those machines on Amiga allows to recreate the same analog video signal as the Original. Few machines can do that actually. 
-
 ...
 
 ... ( to be perfectly honest, a PC can't, but the raspberry Pi has a PAL/NTSC capable analog video output hidden in the audio synch, ... that even can be genlocked with an Amiga, but that's another story. )
@@ -187,6 +184,8 @@ Mame will then be able to choose those new modes after reboot.
 
  Gauntlet and lots of atari games  will need  **mode "426x240 HiColor"**.
 
+(For a 5/4 screen or other screen ratio, consider a missing resolution should have same height as emulated screen, then compute the width with a rule of 3, and round it to the next 16 multiple. Hey, easy math ! ask your AI if you can't do that.)
+
 Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
 Also note there are P96 versions on Aminet , and that individual Computer sells excellent revised versions.
 
@@ -206,3 +205,13 @@ A lot of arcade games had vertical screens, which were actually rotated CRT scre
 ![Using an Amiga1200 with a vertical shooter and vertical screen](guideimg/vertical.gif)
 
 ***
+##  Using Amiga AGA screens
+
+You can perfectly get rid of P96/CGX and use only AGA screen modes, or explicitly choose those modes.
+
+ Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz. If you use Vertical synchronisation with ChangeSCreenBuffer(), When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (exactly like when japanese were adapting their consoles for european TVs in the 80's, we used to play games at 83% speed.). European AGA users with compatible monitors may enable the AmigaOS NTSC driver for this purpose: even a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen mode requester. 
+
+Also configure a bit of Overscan in Sys:Prefs to reach a resolution of 320x224 60Hz, which was very common for arcade game.
+
+Note vertical shooter like "Slap Fight" needs a 276pixel height screen, and you need to see the weapon selector at the bottomn the screen. A Default low PAL resolution allow 256 lines, but with the overscan prefs tools, you can perfectly enable 276 lines and play slap fight on AGA PAL.
+
