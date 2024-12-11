@@ -79,8 +79,7 @@ Screen mode is choosen automatically at game start, else you can choose it expli
    - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
    - **Single** Will draw on visible video memory, which can do horizontal lines glitches when fast. Yet your fastest option for current drivers.
-   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 driver implementation occurs huge cpu slowdown (it may evolve, I hope seriously.) If you use only AGA this is your best choice. Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz.When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (exactly like when japanese were adapting their consoles for european TVs in the 80's, we used to play games at 83% speed.). European AGA users with compatible monitors may enable the AmigaOS NTSC driver for this purpose: even a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen mode requester. Also configure a bit of Overscan in Sys:Prefs to reach a resolution of 320x224 60Hz, which was very common for arcade game.
-
+   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 driver implementation occurs huge cpu slowdown (it may evolve, I hope seriously.) If you use only AGA this is your best choice.
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * **On Workbench ** Use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
 * **Bad Frameskip** Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
@@ -205,13 +204,3 @@ A lot of arcade games had vertical screens, which were actually rotated CRT scre
 ![Using an Amiga1200 with a vertical shooter and vertical screen](guideimg/vertical.gif)
 
 ***
-##  Using Amiga AGA screens
-
-You can perfectly get rid of P96/CGX and use only AGA screen modes, or explicitly choose those modes.
-
- Be warned most arcade games were running at 60fps, AGA PAL is 50Hz , AGA NTSC is 60Hz. If you use Vertical synchronisation with ChangeSCreenBuffer(), When synching a 60Hz game at 50Hz , you will run at 83% of its native speed (exactly like when japanese were adapting their consoles for european TVs in the 80's, we used to play games at 83% speed.). European AGA users with compatible monitors may enable the AmigaOS NTSC driver for this purpose: even a PAL Amiga can perfectly display a NTSC 60Hz screen, just copy SYS:Storage/Monitors/NTSC to SYS:Devs/Monitors and reboot, NTSC modes will appear in your screen mode requester. 
-
-Also configure a bit of Overscan in Sys:Prefs to reach a resolution of 320x224 60Hz, which was very common for arcade game.
-
-Note vertical shooter like "Slap Fight" needs a 276pixel height screen, and you need to see the weapon selector at the bottomn the screen. A Default low PAL resolution allow 256 lines, but with the overscan prefs tools, you can perfectly enable 276 lines and play slap fight on AGA PAL.
-
