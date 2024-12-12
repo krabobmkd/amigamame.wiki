@@ -116,6 +116,9 @@ Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a
 A very configurable matrix can decide to which player and with which hardware a port will be used. It
 must be used in coordination with the internal "Inputs for this game" configuration in the game menu with tab key, when game is running.
      
+ **Note:** The default configuration works well with both mouse and joystick for Player1 because Mame see the mouse as the Analog Controller which is different than joyticks or pads. Declaring more than one joystick to the same player will not work and one port will "steal" the controls of the other port in that case. Just redirect one hardware port to a player, and consider mouses can then be added. (This is true for the current version, it may evolve so many joyticks stands for the same player).
+
+
 ### Some Games need special controls	  
  Most arcade machines would need 8 directions joysticks per players, paired with 1 to 8 buttons according to games, but you must realize
   some MAME games need Analog controllers:
