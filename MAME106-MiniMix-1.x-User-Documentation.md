@@ -3,7 +3,7 @@
 The licence is GPL, sources at https://github.com/krabobmkd/amigamame. 
 **This application needs roms that are all strictly copyrighted. **
 
- This version try to focus on speed over accuracy to target a Pistorm rPi3 speed (or slower), and integration of specific Amiga functions, controllers, for up to 4 players.
+ This version tries to focus on speed over accuracy to target a Pistorm rPi3 speed (or slower) and the integration of specific Amiga functions and controllers for up to 4 players.
 
  Manual:
 * [Prerequesite and installation](#prerequesite-and-installation)
@@ -19,12 +19,12 @@ Best Usage and Hints:
 
 ## Prerequesite and installation
 
-- This need a 68060 compatible CPU with Floating-Point-Unit.
-- You need a RTG dtriver (P96 or CGX) for better display. Since version R1, AGA can remap any color mode to 256c 8bit screens.
-- You will need an AHI Audio driver, else games will be mute. (This is a free and very usefull)
-- You will need MUI for the interface. If MUI is not found you can still use command line with  "Mame106 archive". Also this App takes the best advantages of MUI5, you can download it at: https://github.com/amiga-mui/muidev/releases
+- This needs a 68060 compatible CPU with Floating-Point-Unit.
+- You need a RTG driver (P96 or CGX) for better display. Yet AGA can remap any color mode to 256c 8bit screens.
+- You will need an AHI Audio driver, else games will be mute. (Amiga Hardware Interface is free and very useful.)
+- You will need MUI for the interface. If MUI is not found you can still use command line with  "Mame106 archivename". Also this App takes the best advantages of MUI5, you can download it at: https://github.com/amiga-mui/muidev/releases
 
- To install, just copy the directory. The main executable will search its ressource around him by default. 
+ To install, just copy the directory. The main executable will search its resources around itself by default. 
  This program will write and read many configuration files in a "user" directory. 
  The App's icon tooltips can handle some options, select the icon and go to information, move to the tooltip page:
  You can set USERDIR=mypath to any place, else by default it will be aside the App (PROGDIR:user).
@@ -32,20 +32,20 @@ Best Usage and Hints:
 ***
  
 ## General use
- This Emulator needs zipped roms in "roms" directory. You can change the roms directory in Miscellaneous panel.
+ This emulator needs zipped roms in "roms" directory. You can change the roms directory in Miscellaneous panel.
 
  ** You have to use roms from Mame106 romset , or MameAdvance romset. Most rom archives from other MAME version will not work**
 
  ![Game driver list interface](guideimg/mmdriverlist.gif)
 
-Each games have a 8 characters name that identify their archive. a lot of games need a "parent rom" archive to run. The interface list indicates the parents.
+Each game has an 8 character name that identifies their archive. A lot of games need a "parent rom" archive to run. The interface list indicates the parents.
 
  When you launch the App the first time, you have the list of all rom archives known. Press "Scan" button to search what you installed:
  then found games are noted in bold, and the list "Show mode" will switch to "Display only found games".
 
  Then double click a game, or select it and press "Start", to launch it. 
 
-The default screen settings will try to open the best screen mode, default input controls settings defines arrow key Alt/shift keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game uses Analog inputs you can use your mouse in mouse port1. 
+The default screen settings will try to open the best screen mode, default input control settings defines arrow key Alt/shift keyboard keys and joystick/CD32 pads in port2 for player1. Also if the game uses analog inputs you can use your mouse in mouse port1. 
  ** Coins key are 5/6/7/8 in the upper row, Start button are 1/2/3/4 in the upper row, not in the numeric pad.**
 
 Your panels preferences are saved in file user/main.cfg in xml format. 
