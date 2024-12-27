@@ -89,8 +89,6 @@ Then there is the preferences applied for games that share a specific resolution
  
 ...
 
-... ( to be perfectly honest, a PC can't, but the raspberry Pi has a PAL/NTSC capable analog video output hidden in the audio synch, ... that even can be genlocked with an Amiga, but that's another story. )
-
 ***
 ## Audio Configuration Panel
 
@@ -106,7 +104,12 @@ A few early games sound emulation can use a base of sound samples (basically QBe
 ***
 ## Controllers Panel
 
- **Bad news: Most "Mitsumi" keyboards on Amiga classics (A1200,A500, ...) have most keys "interblocking" other keys on the keyboard**. This is a hardware limitation. It is said that Amigas with other keyboard models could have many more keys tested at the same time, but it is rare. If you keep a letter key pressed on A1200, all other keys on the same rows will not be seen. That's why you can only use Keyboard for one player using arrows and alt+shift. Mame MiniMix is preconfigured for this, and a second player on keys SDFE, but it would only be for rare hardware configurations. We recommand you to use primarily a CD32 7Button pad, greatly supported. Some compatible CD32 pads are currently produced, there is something called "Boomerang B432" and other models. MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
+ **Bad news: Most "Mitsumi" keyboards on Amiga classics (A1200,A500, ...) have most keys "interblocking" other keys on the keyboard**. This is a hardware limitation. It is said that Amigas with other keyboard models could have many more keys tested at the same time, but it is rare. If you keep a letter key pressed on A1200, all other keys on the same rows will not be seen. That's why you can only use Keyboard for one player using arrows and alt+shift. Mame MiniMix is preconfigured for this, and a second player on keys SDFE, but it would only be for rare hardware configurations. We recommand you to use primarily a CD32 7Button pad, greatly supported. Some compatible CD32 pads are currently produced:
+ - there is something called "Boomerang B432" . 
+ - Amigakit used to produce their own model.
+ - You can build one by using a SNES-like Usb pad and change the PCB like described here: https://www.daemonbite.com/ktrl/ktrl-cd32.html
+
+MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
 
 Additionally, Sega Master System pads with 2 buttons will also be OK on Port1 and 2, and Sega Megadrive/Genesis should also support 2 buttons. Sega used to wire the second button the same way as amiga mouses and CD32 pads, But be warned: **Never use an Amstrad+ or MSX2 2 button pads: the second button is wired to the 5v pin of the Amiga.** On Amiga 500 this is known to short circuit your CIA timer and kill things. Inform yourself and know what you do when you plug things, there were **no** Joystick standard and controllers are not necessarily "Plug and play". Particularly, Do not unplug a CD32 pad when Amiga is On.
  
