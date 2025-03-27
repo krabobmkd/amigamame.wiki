@@ -11,6 +11,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Display configuration Panel](#display-configuration-panel)
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
+* [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
 Best Usage and Hints:
