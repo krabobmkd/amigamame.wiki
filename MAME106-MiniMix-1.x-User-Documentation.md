@@ -16,6 +16,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 Best Usage and Hints:
 * [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
 * [Using a rotated screen for Vertical Shooters](#using-a-rotated-screen-for-vertical-shooters)
+* [Finetuning audio with AHIPrefs](#finetuning-audio-with-ahiprefs)
 
 ## Prerequesite and installation
 
