@@ -210,3 +210,19 @@ A lot of arcade games had vertical screens, which were actually rotated CRT scre
 ![Using an Amiga1200 with a vertical shooter and vertical screen](guideimg/vertical.gif)
 
 ***
+## Finetune audio with AHIPrefs
+MAME106Minimix uses the default AHI Mode for audio output.
+
+With tool Sys:prefs/AHI you can choose this default mixing mode, and configure it.
+
+An audio mixer can use the Amiga native Paula sound chip, or another chip using a sound card if you own that.
+If your AHI installation is well configured, you can achieve an excellent sound even with Paula, and you will also be able to launch several apps using AHI at the same times and listen all of them, which is impossible without AHI.
+
+This is a very well known thing amongst Amiga users:
+
+AHI provide a 14Bits mixer that theorically push ups the classic 8Bit rendering to 14Bit precision using hardware trick.
+MAME106Minimix sends 16bit precision audio Data to AHI, so the 14Bit mixer may benefit from that. You should also at least ask for 22050 Khz of frequency, which gives actually good quality. Paula can't reach the modern CD-like 44Khz, its limit is 27Khz (or 33Khz if...).
+You may also choose the number of Channels available. This is said that choosing more channels lower the volume down on some drivers and AHI implementations (untested).
+
+![Image of AHIPrefs screen mode tool](guideimg/ahiprefs.gif)
+
