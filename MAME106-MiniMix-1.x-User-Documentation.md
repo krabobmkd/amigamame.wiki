@@ -171,8 +171,16 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 ### Best configuration for Street Fighters
  Street Fighters are games for 1 or 2 players with 6 buttons each.
 2 CD32 pads are perfect for this and control panel should look like this:
+
 ![Image of controls for sf2](guideimg/inputsforsf2.gif)
 
+### Best configuration for Operation Thunderbolt.
+Operation Thunderbolt was a 2 players game with 2 lightguns with 2 buttons each.
+2 Amiga mouse or trackballs are perfect for this, your second buttons will launch bomb.
+
+ Control panel should look like this:
+
+![Image of controls for sf2](guideimg/inputsforopthnder.gif)
 
 
 ***
