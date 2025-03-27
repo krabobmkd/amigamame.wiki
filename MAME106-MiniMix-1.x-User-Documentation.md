@@ -210,7 +210,7 @@ A lot of arcade games had vertical screens, which were actually rotated CRT scre
 ![Using an Amiga1200 with a vertical shooter and vertical screen](guideimg/vertical.gif)
 
 ***
-## Finetune audio with AHIPrefs
+## Finetuning audio with AHIPrefs
 MAME106Minimix uses the default AHI Mode for audio output.
 
 With tool Sys:prefs/AHI you can choose this default mixing mode, and configure it.
