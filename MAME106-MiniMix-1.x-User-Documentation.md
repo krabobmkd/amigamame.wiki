@@ -166,6 +166,15 @@ You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
  Remember You can always use MAME's internal configuration to eventually redirect both port buttons for the same player.
 
+## Controllers Panel Examples
+
+### Best configuration for Street Fighters
+ Street Fighters are games for 1 or 2 players with 6 buttons each.
+2 CD32 pads are perfect for this and control panel should look like this:
+![Image of controls for sf2](guideimg/inputsforsf2.gif)
+
+
+
 ***
 ## Miscellaneous Configuration
 
