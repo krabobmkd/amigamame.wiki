@@ -175,13 +175,28 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 ![Image of controls for sf2](guideimg/inputsforsf2.gif)
 
 ### Best configuration for Operation Thunderbolt.
-Operation Thunderbolt was a 2 players game with 2 lightguns with 2 buttons each.
+Operation Thunderbolt was a cooperative 2 players game with 2 lightguns with 2 buttons each.
 2 Amiga mouse or trackballs are perfect for this, your second buttons will launch bomb.
 
  Control panel should look like this:
 
-![Image of controls for sf2](guideimg/inputsforopthnder.gif)
+![Image of controls for opthunder](guideimg/inputsforopthnder.gif)
 
+### Suggestion of controls for Bomberman
+Bomberman arcade is a 4 players game which just need 4 joystick with one button each.
+This is the perfect time to use your Parallel port joystick expander and plug 4 joysticks !
+(note the neogeo version is just for 2 players)
+Watch out, control panel must look like this:
+
+![Image of controls for bomberman](guideimg/inputsforbbman.gif)
+
+### Suggestion of controls for Forgotten Worlds
+Excellent case this one: it's a 2 players game with very particular inputs, as each player have a joystick, but the button is also a rotative pad, that decide the direction of the shoot.
+This time you can either use CD32pads and configure inc/dec buttons to mimic the rotation, or...
+with a parallel port extension, use the joystick from the extension, and the 2 first ports as analog inputs to micmic the rotation.
+in which case the control panel must look like this:
+
+![Image of controls for fgworld](guideimg/inputsforfgworld.gif)
 
 ***
 ## Miscellaneous Configuration
