@@ -107,9 +107,10 @@ A few early games sound emulation can use a base of sound samples (basically QBe
 ## Controllers Panel
 
  **Bad news: Most "Mitsumi" keyboards on Amiga classics (A1200,A500, ...) have most keys "interblocking" other keys on the keyboard**. This is a hardware limitation. It is said that Amigas with other keyboard models could have many more keys tested at the same time, but it is rare. If you keep a letter key pressed on A1200, all other keys on the same rows will not be seen. That's why you can only use Keyboard for one player using arrows and alt+shift. Mame MiniMix is preconfigured for this, and a second player on keys SDFE, but it would only be for rare hardware configurations. We recommand you to use primarily a CD32 7Button pad, greatly supported. Some compatible CD32 pads are currently produced:
- - there is something called "Boomerang B432" . 
- - Amigakit used to produce their own model.
+ - there is something called "Boomerang B432" in stores. 
+ - Amigakit used to produce their own CD32 pad model.
  - You can build one by using a SNES-like Usb pad and change the PCB like described here: https://www.daemonbite.com/ktrl/ktrl-cd32.html
+ - adapter "Amega 32" (Mega Drive Gamepad to AmigaCD32 adapter) allows to use Sega Megadrive/Genesis 3 or 6 buttons pads, not mentioning it would work with the dreaded "Sega Arcade Power Sticks".
 
 MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
 
