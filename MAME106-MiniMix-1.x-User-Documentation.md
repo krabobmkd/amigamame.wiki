@@ -154,7 +154,7 @@ You can use mouse for Arkanoid, and use the left mouse button to shot when you g
   
   Mame106 MiniMix uses the lowlevel.library to get controller states. "Lowlevel" was introduced with AmigaOS3.1 and Amiga CD32 consoles, 
  with the aim of helping game developpers create modern games on Amiga with modern controllers. Thus, this allows reading the 7 buttons
- of 2 CD32 pads plugging in the DB9 mouse and joy port, as lowlevel port 1 and 2, like it would be for a CD32.
+ of 2 CD32 pads plugged in the DB9 mouse and joy port, known as lowlevel port 1 and 2, like it would be for a CD32.
 
 **The elusive Lowlevel Port 3 and 4, and USB extension.**
    Whereas CD32 and all Amiga have only 2 DB9 controllers inputs, the lowlevel documentation and SDK defines 4 ports, which is some kind of a mystery. "Lowlevel Port 3 and 4" are not the "parallel ports joysticks 3 & 4".
