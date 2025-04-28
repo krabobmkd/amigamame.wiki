@@ -264,7 +264,8 @@ You may also choose the number of Channels available. This is said that choosing
 
 ## AGA and OCS Amiga native display
 
- From version 1.3 if you don't have any P96 or CGX video driver installed, MAME Minimix will be able to choose a 256,32 or 16 color screen mode. Now color remap is more precise, and original screen size will be resized.
+ From version 1.3 if you don't have any P96 or CGX video driver installed, MAME Minimix will be able to choose a 256,32 or 16 color screen mode. Now color remap is more precise, and original screen size will be adapted.
+You can choose explicitly a PAL or NTSC video mode, now the color depth is selectable (8b,7b,6b,5b,4b,...).
  With PiStorm, video memory writing is all the more slow that the sound thread is also using the bus to write audio.
 Finetune your AHI to use short audio buffers. You should install patch "BlazeWCP" (WCP for WriteChunkyPixels() ) from aminet.net, that will accelerate native rendering by 15 or 20% and accelerate all your OS. You can also use Frameskip option. Some games are better than other on native screens, go test some of them. 
 
