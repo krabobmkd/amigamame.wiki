@@ -115,7 +115,7 @@ A few early games sound emulation can use a base of sound samples (basically QBe
 
 MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
 
-Additionally, Sega Master System pads with 2 buttons will also be OK on Port1 and 2, and Sega Megadrive/Genesis should also support 2 buttons. Sega used to wire the second button the same way as amiga mouses and CD32 pads, But be warned: **Never use an Amstrad+ or MSX2 2 button pads: the second button is wired to the 5v pin of the Amiga.** On Amiga 500 this is known to short circuit your CIA timer and kill things. Inform yourself and know what you do when you plug things, there were **no** Joystick standard and controllers are not necessarily "Plug and play". Particularly, Do not unplug a CD32 pad when the game is running.
+Additionally, Sega Master System pads with 2 buttons will also be OK on Port1 and 2, and Sega Megadrive/Genesis should also support 2 buttons without adapter: Sega used to wire the second button the same way as amiga mouses and CD32 pads, But be warned: **Never use an Amstrad+ or MSX2 2 button pads: the second button is wired to the 5v pin of the Amiga.** On Amiga 500 this is known to short circuit your CIA timer and kill things. Inform yourself and know what you do when you plug things, there were **no** Joystick standard and controllers are not necessarily "Plug and play". Particularly, Do not unplug a CD32 pad when the game is running.
  
 ![Controls by default for one player](guideimg/mmcontrolsdef.gif)
 
