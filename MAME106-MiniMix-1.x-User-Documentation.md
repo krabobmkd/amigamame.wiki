@@ -111,7 +111,7 @@ A few early games sound emulation can use a base of sound samples (basically QBe
  - there is something called "Boomerang B432" in stores. 
  - Amigakit used to produce their own CD32 pad model.
  - You can build one by using a SNES-like Usb pad and change the PCB like described here: https://www.daemonbite.com/ktrl/ktrl-cd32.html
- - adapter "Amega 32" (Mega Drive Gamepad to AmigaCD32 adapter) allows to use Sega Megadrive/Genesis 3 or 6 buttons pads, not mentioning it would work with the dreaded "Sega Arcade Power Sticks".
+ - adapter "Amega 32" (Mega Drive Gamepad to AmigaCD32 adapter) allows to use Sega Megadrive/Genesis 3 or 6 buttons pads, not mentioning it works with the dreaded "Sega Arcade Power Sticks (I&II)". (edited note: For having the chance to test some Megadrive 6bt controllers with Amega32, it is clearly my favorite now.)
 
 MAME MiniMix support 2 CD32 pads plugged in the 2 first ports.
 
