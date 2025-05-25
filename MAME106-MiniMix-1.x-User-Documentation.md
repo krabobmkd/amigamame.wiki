@@ -57,13 +57,13 @@ Delete these files will bring back default settings.
 
 Once game is launch you can use key P to switch pause,
 **Tab key** will open MAME's internal preference panel. Then You can change keys attributions and things there. [Read controllers page about it](#controllers-panel) . We recommand you to be familiar with the internal config panel and keyboard shortcuts.
-
+**Tilde key** upon the tab key, open and close a tuning menu during game that you manipulate with arrows. You can change brightness, but also can boost the sound volume per sound chip, which can be useful.
 ![MAME internal preference panel with Tab key](guideimg/internal.gif)
 
 Other in-game keys are:
  * Esc Quit game back to game list. Also Quit internal tab config panel to game.
  * F3 reset
- * F4 show palette
+ * F4 show palette (use arrows to see the tilemaps base on some games)
  * F7 and Shift-F7 : load save state, then press a numeric pad number for slots.
  * F10 switch Workbench Window / Fullscreen.
  * Help Key displays performance.
@@ -99,6 +99,8 @@ Then there is the preferences applied for games that share a specific resolution
  You need to install AHI, the "Audio Hardware Interface" on your AmigaOS.
  22Khz gives a very good quality, but it is important that your default AHI mode is also at least configured for 22Khz.
  If you have sound problems, use AHI configuration tool in Sys:Prefs/AHI .
+
+Sound volume is most often low, but mixing is done per game according to measured data on real arcade machines. You may turn up your volume, but you can also use **Tilde key** menu during game, and with arrows you can reach and boost volume per Sound chip. This preference is saved in user/game.cfg, per game.
 
 ** Allow Extra Sample**
 A few early games sound emulation can use a base of sound samples (basically QBert , dkong,...). If you want QBert to talk you need to enable that, and install a qbert.zip containing wav file in a samples directory. Watch out: roms/qbert.zip and samples/qbert.zip are two different files, and you can **NOT** use the same directory for roms and samples.
