@@ -278,3 +278,8 @@ You can choose explicitly a PAL or NTSC video mode, now the color depth is selec
 
 Finetune your AHI to use short audio buffers. You should install patch "BlazeWCP" (WCP for WriteChunkyPixels() ) from aminet.net, that will accelerate native rendering by 15 or 20% and accelerate all your OS. Do not install obsolete patch NewWPA8.
  You can also use Frameskip option. 
+
+## Running 68060 version on Amiga OS4 PPC
+
+The executable is compiled for 68060 with FPU with double float support, and it seems the OS4 68000 emulation called Petunia does not support it in JIT mode. Disabling JIT has been reported to work (this should be a ticket at Hyperion).
+Also version 1.4 has a nasty bitmap copy optimization that doesn't work on OS4, this code should be now automatically disabled in r1.5 if layers.library versions is (>=50), which means OS4.
