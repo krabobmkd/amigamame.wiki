@@ -9,6 +9,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Prerequesite and installation](#prerequesite-and-installation)
 * [General use](#general-use)
 * [Display configuration Panel](#display-configuration-panel)
+* [Display Configuration for Vector Games](#display-configuration-for-vector-games)
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
 * [Controllers Panel Examples](#controllers-panel-examples)
