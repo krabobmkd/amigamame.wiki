@@ -93,6 +93,11 @@ Then there is the preferences applied for games that share a specific resolution
 ...
 
 ***
+## Display Configuration for Vector Games
+
+ Since release 1.5, vector games are implemented. Of course they have no defined screen mode or resolution. These games have just "vector" as resolution string in the game list,and you can sort them by sorting with the resolution column. If you select a vector game, the Vector screen configuration will be enabled in the Display panel. There you can choose the applied rendering resolution, amongst other things (antialias, glow effect). Then if you let "Find Best" Screen Mode, it will choose a mode according to the applied screen vector resolution. By default rendering use 15bit RGB, you can select 32b RGB with option "HighColor", which will also be used by "Find Best" screen mode.
+
+***
 ## Audio Configuration Panel
 
  You can enable or disable Audio, and change frequency.
