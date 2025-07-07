@@ -285,8 +285,8 @@ Finetune your AHI to use short audio buffers. You should install patch "BlazeWCP
 ***
 ## Running 68060 version on Amiga OS4 PPC
 
-The executable is compiled for 68060 with FPU with double float support, and it seems the OS4 68000 emulation called Petunia does not support it in JIT mode. Disabling JIT has been reported to work (this should be a ticket at Hyperion).
-Also version 1.4 has a nasty bitmap copy optimization that doesn't work on OS4, this code should be now automatically disabled in r1.5 if layers.library versions is (>=50), which means OS4. Better idea would be to port this on OS4 or use the existing SDL version of MAME.
+The executable is compiled for 68060 with FPU with double float support, and the OS4 68k emulation stack called Petunia does not support it in JIT mode. Disabling JIT with tool SYS/Prefs/Compatibility has been reported to make it work ( This should be a bug report at Hyperion, remember anything can be corrected if correctly reported. ).
+Also Minimix r1.4 has a nasty bitmap copy optimization that doesn't work on OS4, this code should be now automatically disabled since r1.5 if layers.library version is (>=50).  else disable optimisation in Misc Panel. A better idea would be to port Minimix on OS4, it just wouldn't benefit the 68k specific optimisations. Note there are many other MAME ports on Amiga OS4 available at os4depot.
 
 
 ***
