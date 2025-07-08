@@ -1,4 +1,4 @@
-# MAME106 Minimix Developper notes
+# MAME106 Minimix Developer notes
 
 ## Quick original Mame106 sources presentation.
 
@@ -33,5 +33,58 @@ To make it clear "Memory is stored by value according to the bus size".  This is
   
  all cpu code emulations are under directory cpu/ , all sound chip emulation under sound/ .
  Now you know all you need to know about those old branches of MAME.
+
+# Build instructions
+
+If not done, Install a working bebbo gcc6.5 on linux, windows or macos. follow instructions at : https://github.com/bebbo/amiga-gcc 
+
+also install git and cmake.
+
+...Then in some directory do:
+
+
+
+git clone https://github.com/krabobmkd/amigacommonlibs
+
+
+
+git clone https://github.com/krabobmkd/amigamame
+
+
+
+cd amigamame
+
+
+
+git switch main
+
+
+
+... then download mame106 source at https://github.com/mamedev/historic-mame/releases/download/mame0106/mame0106s.zip unzip and do a non-overwriting copy in amigamame/mame106 to add the missing files.
+
+then still in amigamame:
+
+
+mkdir amiga-mame-build
+
+
+cd amiga-mame-build
+
+
+cmake ../amigamame106/ -DCMAKE_TOOLCHAIN_FILE=../../amigacommonlibs/cmake/Modules/Platform/m68k-amigaos.cmake -DCMAKE_BUILD_TYPE=Release
+
+
+.. then build with:
+
+
+cmake --build .
+
+
+The cmake platform will search gcc compiler in /opt/amiga on linux and macos, or search it from path. Windows will only look C:\cygwin64\opt\amiga , if it's elsewhere edit the platform file. Yes, the Windows version is also working. This cmake platform:
+
+    -allows .s assembler files with old 68k syntax to be automatically assembled with vasm.
+    -configures "-ansi, -D__AMIGA__ -unsigned-char" but let other options to be specified by projects.
+
+For development, you may also configure a "amiga gcc platform" with an IDE like QtCreator or VSCode, using this cmake platform in amigacommonlibs/cmake/Modules/Platform/m68k-amigaos.cmake.
 
 
