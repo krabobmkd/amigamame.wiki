@@ -190,7 +190,22 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 - C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
 - 1990 era PC Gaming flight simulator joystick, or other controller using "DB15 PC gameport" with analog pins can be supported with a simple adapter cable like described here (french page): http://obligement.free.fr/articles/utiliser_manette_pc_amiga.php . These contollers are also ultra common, cheap, and easy to find.
 
+Important note: in MAME you can use a digital joystick an emulated analog input, but you can't use an analog joystick for an emulated digital input. If you launch a game that needs no analog input, your device will not be used. You check if game needs analog in tab key menu during game, then entry "Input (This Games)". For Any driving game with 
+###  Amiga Proportional Joysticks and other Analog potentiometer based controllers
+
+ Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device.
+
+
+ Supported analog devices are:
+- a few legit Flight simulator looking joysticks were produced, using potentiometers, around 1988. So rare a few photo exists.
+- C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
+- 1990 era PC Gaming flight simulator joystick, or other controller using "DB15 PC gameport" with analog pins can be supported with a simple adapter cable like described here (french page): http://obligement.free.fr/articles/utiliser_manette_pc_amiga.php . These contollers are also ultra common, cheap, and easy to find.
+
 Important note: in MAME you can use a digital joystick an emulated analog input, but you can't use an analog joystick for an emulated digital input. If you launch a game that needs no analog input, your device will not be used. You check if game needs analog in tab key menu during game, then entry "Input (This Games)". For Any driving game with wheels, cabinet simulators, arkanoid: Analog input is needed, and will be automatrically selected if configured.
+
+
+ To finish, note "Amiga Analog controllers" have no pins in common with classic joysticks, ports are reconfigured with different circuitry when configured. 
+wheels, cabinet simulators, arkanoid: Analog input is needed, and will be automatrically selected if configured.
 
 
  To finish, note "Amiga Analog controllers" have no pins in common with classic joysticks, ports are reconfigured with different circuitry when configured. 
