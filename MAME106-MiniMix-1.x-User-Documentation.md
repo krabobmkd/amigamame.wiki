@@ -179,6 +179,14 @@ You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
  Remember You can always use MAME's internal configuration to eventually redirect both port buttons for the same player.
 
+###  Winning 2 more buttons on parallel port joystick extensions.
+
+ As said, commodore officially supported joystick 3 & 4, and defined which joystick pin would correspond to which parallel port pin, and
+so all produced parallel port extensions you'll find support only 1 button per joystick. 
+
+1 button is ok with such 4 players game sas "bomberman" and "gauntlet", but for "Simpsons", "tmnt1&2", and "cadillac", you absolutely need 2 buttons to jump and attack. So, since 2 buttons pads (SMS like) are just one wire in the adapter, since version r1.6 Minimix propose you to just weld 2 more wires to your adapter. For port 3 second fire it was easy because ther was one signal left at parallel port pin 12 (signal PE or POUT).
+ For port4 second fire is more hard to add  - TODO - documentation not finished
+
 
 ###  Amiga Proportional Joysticks and other Analog potentiometer based controllers
 
