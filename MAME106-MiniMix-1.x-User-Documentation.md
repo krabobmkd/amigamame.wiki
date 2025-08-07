@@ -181,12 +181,13 @@ Such devices are always produced and can be found at your favorite Amiga store. 
 
 ###  Winning 2 more buttons on parallel port joystick extensions.
 
- As said, commodore officially supported joystick 3 & 4, and defined which joystick pin would correspond to which parallel port pin, and
+ As said, commodore officially supported joystick 3 & 4, and defined which joystick pin would correspond to which parallel port pin,
 so all produced parallel port extensions you'll find support only 1 button per joystick. 
 
-1 button is ok with such 4 players game sas "bomberman" and "gauntlet", but for "Simpsons", "tmnt1&2", and "cadillac", you absolutely need 2 buttons to jump and attack. So, since 2 buttons pads (SMS like) are just one wire in the adapter, since version r1.6 Minimix propose you to just weld 2 more wires to your adapter. For port 3 second fire it was easy because ther was one signal left at parallel port pin 12 (signal PE or POUT).
- For port4 second fire is more hard to add  - TODO - documentation not finished
-
+1 button is ok with such 4 players game sas "bomberman" and "gauntlet", but for "Simpsons", "tmnt1&2", and "cadillac", you absolutely need 2 buttons to jump and attack. So, as the second button is just one more wire in the adapter, since version r1.6 Minimix propose you to just weld 2 more wires to your adapter. For port 3 "Bt2" it was easy because there was one signal left at parallel port pin 12 (signal PE or POUT).
+ For port4 Bt2, only the ACK signal is left (pin 10), so only ...
+ They have both to be soldered with pin 9 of each DB9 ports.
+ ![Image of Parallel Port Pins to Solder](guideimg/parportBt2.gif)
 
 ###  Amiga Proportional Joysticks and other Analog potentiometer based controllers
 
@@ -197,10 +198,14 @@ so all produced parallel port extensions you'll find support only 1 button per j
 - a few legit Flight simulator looking joysticks were produced, using potentiometers, around 1988. So rare a few photo exists.
 - C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
 - 1990 era PC Gaming flight simulator joystick, or other controller using "DB15 PC gameport" with analog pins can be supported with a simple adapter cable like described here (french page): http://obligement.free.fr/articles/utiliser_manette_pc_amiga.php . These contollers are also ultra common, cheap, and easy to find.
+Here is the DB25 DB9 Analog adapter. Watch out, digital adapter is something else:
+ ![Image of PC gameport to Amiga Analog adapter](guideimg/pcgameport2amigaanalog.gif)
 
  When game is launch, **such devices needs recalibration** . This is done easily by going far in all directions, for all axis, at the begining of the game. Some popup will tell you that.
 
 Important note: in MAME you can use a digital joystick for an emulated analog input, but you can't use an analog joystick for an emulated digital input. If you launch a game that needs no analog input, your device will not be used. You check if game needs analog in tab key menu during game, then entry "Input (This Games)". For Any driving game with wheels, cabinet simulators and arkanoids: Analog input is needed, and will be automatically selected.
+
+ ![Analog Absolute device used a wheel](guideimg/absoluteanalog.gif)
 
  Note: An anlog wheel looking device is perfect to mimic steering wheel in car games. Mouses and trackballs movements had to be "recentered" each time, so this is the first time we can use actual "Absolute analog" real steering wheel controller for a car game, and it's way better in that case.
 
