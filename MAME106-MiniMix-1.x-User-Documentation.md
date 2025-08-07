@@ -198,7 +198,10 @@ so all produced parallel port extensions you'll find support only 1 button per j
 - a few legit Flight simulator looking joysticks were produced, using potentiometers, around 1988. So rare a few photo exists.
 - C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
 - 1990 era PC Gaming flight simulator joystick, or other controller using "DB15 PC gameport" with analog pins can be supported with a simple adapter cable like described here (french page): http://obligement.free.fr/articles/utiliser_manette_pc_amiga.php . These contollers are also ultra common, cheap, and easy to find.
+
 Here is the DB25 DB9 Analog adapter. Watch out, digital adapter is something else:
+
+
  ![Image of PC gameport to Amiga Analog adapter](guideimg/pcgameport2amigaanalog.gif)
 
  When game is launch, **such devices needs recalibration** . This is done easily by going far in all directions, for all axis, at the begining of the game. Some popup will tell you that.
