@@ -12,6 +12,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Display Configuration for Vector Games](#display-configuration-for-vector-games)
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
+* [Winning 2 more buttons on parallel port joystick extensions](#winning-2-more-buttons-on-parallel-port-joystick-extensions)
 * [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
