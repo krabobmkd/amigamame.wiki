@@ -12,7 +12,8 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Display Configuration for Vector Games](#display-configuration-for-vector-games)
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
-* [Winning 2 more buttons on parallel port joystick extensions](#winning-2-more-buttons-on-parallel-port-joystick-extensions)
+* [Winning more buttons on parallel port joystick extensions](#winning-more-buttons-on-parallel-port-joystick-extensions)
+* [Amiga proportional Joysticks and other potentiometer based controllers](#amiga-proportional-joysticks-and-other-potentiometer-based-controllers)
 * [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
@@ -180,17 +181,17 @@ You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
  Remember You can always use MAME's internal configuration to eventually redirect both port buttons for the same player.
 
-###  Winning 2 more buttons on parallel port joystick extensions.
+###  Winning more buttons on parallel port joystick extensions.
 
  As said, commodore officially supported joystick 3 & 4, and defined which joystick pin would correspond to which parallel port pin,
 so all produced parallel port extensions you'll find support only 1 button per joystick. 
 
-1 button is ok with such 4 players game sas "bomberman" and "gauntlet", but for "Simpsons", "tmnt1&2", and "cadillac", you absolutely need 2 buttons to jump and attack. So, as the second button is just one more wire in the adapter, since version r1.6 Minimix propose you to just weld 2 more wires to your adapter. For port 3 "Bt2" it was easy because there was one signal left at parallel port pin 12 (signal PE or POUT).
- For port4 Bt2, only the ACK signal is left (pin 10), so only ...
- They have both to be soldered with pin 9 of each DB9 ports.
+1 button is ok with such 4 players game sas "bomberman" and "gauntlet", but for "Simpsons", "tmnt1&2", and "cadillac", you absolutely need 2 buttons to jump and attack. So, as the second button is just one more wire in the adapter, since version r1.6 Minimix propose you to just weld 2 more wires to your adapter. For port 3 "Bt2" it was easy because there was one signal left at parallel port pin 12 (signal PE or POUT). This was validated.
+ For port4 Bt2, only the ACK signal is left (pin 10), so there is an experimental code to try to have the value with an interupt, for the moment (r1.6) it doesn't work jor joy4/bt2.
+ They have each to be soldered with pin 9 of each DB9 ports output , which is the pin for second button".
  ![Image of Parallel Port Pins to Solder](guideimg/parportBt2.gif)
 
-###  Amiga Proportional Joysticks and other Analog potentiometer based controllers
+###  Amiga proportional Joysticks and other potentiometer based controllers
 
  Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device.
 
