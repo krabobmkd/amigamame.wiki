@@ -193,7 +193,7 @@ so all produced parallel port extensions you'll find support only 1 button per j
 
 ###  Amiga proportional Joysticks and other potentiometer based controllers
 
- Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device. Also, some devices need to have there axis inverted (left with right or up with down), there are checkboxes for this in the control panel.
+ Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device. Also, some devices need to have their axis direction inverted, there are checkboxes for this in the control panel.
 
 
  Supported analog devices are:
