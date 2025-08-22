@@ -196,6 +196,8 @@ so all produced parallel port extensions you'll find support only 1 button per j
  Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device. Also, some devices need to have their axis direction inverted, there are checkboxes for this in the control panel.
 
 
+ * Important note: The Analog port initialisation fights with the system libraries to acquire and reconfigure the port. If you just plugged something else before, the initialisation could silently fail. The best rule is to switch off the Amiga, plug your analog controller, and switch on, to make sure nothing would acquire the ports. *
+
  Supported analog devices are:
 - a few legit Flight simulator looking joysticks were produced, using potentiometers, around 1988. So rare a few photo exists.
 - C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
