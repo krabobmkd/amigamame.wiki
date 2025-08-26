@@ -252,6 +252,11 @@ in which case the control panel must look like this:
 
 ![Image of controls for fgworld](guideimg/inputsforfgworld.gif)
 
+### How to play Silkworm alone with the Jeep ?
+
+ Silkworm is an excellent ShootEmUp with 2 cooperative players, Player 1 being always an helicopter, and Player 2 being always a Jeep.
+If you are a single player with a joystick in port 2, you just have to select "Player 2" instead of player 1 in the control panel for this port, then in game press "start 2" (key 2 on upper line) ...and you will control the Jeep in single player mode. Yes, that's how powerfull is the Control panel.
+
 ***
 ## Miscellaneous Configuration
 
