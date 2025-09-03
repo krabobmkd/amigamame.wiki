@@ -23,6 +23,7 @@ Best Usage and Hints:
 * [Finetuning audio with AHIPrefs](#finetuning-audio-with-ahiprefs)
 * [AGA and OCS Amiga native display](#aga-and-ocs-amiga-native-display)
 * [Running 68060 version on Amiga OS4 PPC](#running-68060-version-on-amiga-os4-ppc)
+* [Installing Demoscene Demo drivers](#installing-demoscene-demo-drivers)
 
 
 ## Prerequesite and installation
@@ -336,3 +337,6 @@ Also Minimix r1.4 has a nasty bitmap copy optimization that doesn't work on OS4,
 
 
 ***
+## Installing Demoscene Demo drivers
+
+...
