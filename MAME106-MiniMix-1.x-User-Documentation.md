@@ -271,7 +271,7 @@ If you are a single player with a joystick in port 2, you just have to select "P
 ***
 ## Create adapted Screen Modes
 
-Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the tool installer by your Retargetable graphics library.
+Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the tool installed by your Retargetable graphics library.
 Mame will then be able to choose those new modes after reboot.
 
  Games that usually have unadapted screens and modes OK for a 16x9 screen:
