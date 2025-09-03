@@ -284,8 +284,7 @@ Mame will then be able to choose those new modes after reboot.
 
 (For a 5/4 screen or other screen ratio, consider a missing resolution should have same height as emulated screen, then compute the width with a rule of 3, and round it to the next 16 multiple. Hey, easy math ! ask your AI if you can't do that.)
 
-After 2 years of huge disappointments with the work of the company that updates the "retargetable graphics library", we don't recommend anymore that you install the so-said "currently-supported" closed source paid version, as numberous new bugs appeared updates after updates, and absolutely no corrections of the bugs we reported happened (we were laughed at). If you are a fan of microsoft like many people, and are already used to sabotaged software, give a try. Of course an opensource equivalent would have been corrected very fast.
- Anyway, it doesn't matter much: like 99% of the fast rtg based Amigas today, you may be using either cafeineOS or amikit, and your rtg version is probably already the best possible. Just don't fall in the same trap as me.
+After huge disappointments with the evolution of the "retargetable graphics library", we don't recommend anymore that you install the currently supported version, as numberous new bugs appeared updates after updates, and absolutely no corrections of the bugs we reported happened. Anyway, it doesn't matter much as you may be using either cafeineOS or amikit, your version is probably already the best possible. 
 
 ![Image of P96 screen mode tool](guideimg/p96prefs.png)
 
