@@ -341,7 +341,7 @@ Also Minimix r1.4 has a nasty bitmap copy optimization that doesn't work on OS4,
 
 Demoscene productions are third party homebrew ROMS you can install without any legal issues, they are usually not games but nice visual effects with music, and art. *MAME106Minimix* is the only version of MAME with (currently) 3 demos internally registered as known roms in its internal database:
 
- - arkcrsn5.zip is provided in directory roms with the official MAME106Minimix package, it could be done because it weight a few kilobytes. This "Cruisin 5 roms by Abyss" demo uses the 8Bit hardware emulation of original Taito "Arkanoid" machine from 1985. This demo was originaly made because the coder actually own such hardware, and created this by replacing the 5 roms.
+ - arkcrsn5.zip is provided in directory roms with the official MAME106Minimix package, it could be done because it weight a few kilobytes. This "Cruisin 5 roms by Abyss (2024)" demo uses the 8Bit hardware emulation of original Taito "Arkanoid" machine from 1985. This demo was originaly made because the coder actually own such hardware, and created this by replacing the 5 roms.
 
  - Demo "Vaporous" by TTE was made in 2025, won a competition at Revision party, and is an extra neogeo romset. It is quite big, so unlike "cruisin'5" you have to download it at: https://files.scene.org/view/parties/2025/revision25/oldskool-demo/tte25-vaporous.zip . To install the demo:  unzip tte25-vaporous, rename file mame/mslug2.zip as vaporous.zip and copy it to roms: it uses same rom mapping as mslug2, but we do have a slot name as "vaporous" with correct rom hash and information in list, so you can have both vaporous and mslug2 in the same roms directory, that way.
 
