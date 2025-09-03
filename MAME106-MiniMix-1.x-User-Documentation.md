@@ -18,7 +18,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
 Best Usage and Hints:
-* [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
+* [Create adapted Screen Modes](#create-adapted-screen-modes)
 * [Using a rotated screen for Vertical Shooters](#using-a-rotated-screen-for-vertical-shooters)
 * [Finetuning audio with AHIPrefs](#finetuning-audio-with-ahiprefs)
 * [AGA and OCS Amiga native display](#aga-and-ocs-amiga-native-display)
@@ -29,7 +29,7 @@ Best Usage and Hints:
 ## Prerequesite and installation
 
 - This needs a 68060 compatible CPU with Floating-Point-Unit.
-- You need a RTG driver (P96 or CGX) for better display. Yet AGA can remap any color mode to 256c 8bit screens.
+- You need a RTG driver (old P96 or CGX) for better display. Yet on AGA we can remap any color mode to 256c 8bit screens.
 - You will need an AHI Audio driver, else games will be mute. (Amiga Hardware Interface is free and very useful.)
 - You will need MUI for the interface. If MUI is not found you can still use command line with  "Mame106 archivename". Also this App takes the best advantages of MUI5, you can download it at: https://github.com/amiga-mui/muidev/releases
 
@@ -88,13 +88,13 @@ Screen mode is choosen automatically at game start, else you can choose it expli
    - **CPU Remap+ScalePixelArray  ** This will use Cybergraphics ScalePixelArray function, which in theory is GPU accelerated with fast scaling, (it's not the case in the current piStorm VCore driver, but it may evolve)
  * Screen Buffer
    - **Single** Will draw on visible video memory, which can do horizontal lines glitches when fast. Yet your fastest option for current drivers.
-   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm P96 driver implementation occurs huge cpu slowdown (it may evolve, I hope seriously.) If you use only AGA this is your best choice.
+   - **Triple Buffer CSB** The official Amiga way of doing multiple asynchronous, synched, screen buffer swapping, using ChangeScreenBuffer() of intuition. Unfortunately, current pistorm video driver implementation occurs huge cpu slowdown (it may evolve, I hope seriously.) If you use only AGA this is your best choice.
    - **Double Buffer SVP** uses the very old graphics trick for doing double buffers before OS3, by using graphics's ScrollViewPort(). Unfortunately, most modern video driver implementations tested will also not support this.
 * **On Workbench ** Use a Workbench Windows instead of full screen at start. When game is running, you can switch that with F10 key.
 * **Bad Frameskip** Do not emulate video chip one frame on two. Can only accelerate games in which slowings are due to Video emulation. Can only gain a few percentage of the emulated speed, and divide the frame rate by 2. CPU emulation can't be bypassed and does 80% of the job on most games.
 
 Then there is the preferences applied for games that share a specific resolution:
-* **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have P96 drivers, it is an excellent idea to **create resolutions that fits your favorite game with the P96 tool in sys:prefs.** Then automatic selection should select it. Look at: [Create adapted P96 Screen Modes](#create-adapted-p96-screen-modes)
+* **Screen Mode Selection** Specify explicitly Screen mode instead of using automatic choice. Sometimes there is "no good" resolution available and if you have RTG drivers, it is an excellent idea to **create resolutions that fits your favorite game with the tool in sys:prefs.** Then automatic selection should select it. Look at: [Create adapted Screen Modes](#create-adapted-screen-modes)
  
 ...
 
@@ -269,9 +269,9 @@ If you are a single player with a joystick in port 2, you just have to select "P
  The third party unibios doesnt work. No idea why.
 
 ***
-## Create adapted P96 Screen Modes
+## Create adapted Screen Modes
 
-Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the P96 tool sys:Prefs/Picasso96Mode (or P96Prefs ?), 
+Some arcade games have non-standard resolution, and none of your Screen Mode would really fit. Intuition will choose a larger resolution that will make your game appear little. You can either configure streight-to-border scaling, but that will slow down. The best solution is to create an adapted screen mode with the tool installer by your Retargetable graphics library.
 Mame will then be able to choose those new modes after reboot.
 
  Games that usually have unadapted screens and modes OK for a 16x9 screen:
@@ -284,8 +284,8 @@ Mame will then be able to choose those new modes after reboot.
 
 (For a 5/4 screen or other screen ratio, consider a missing resolution should have same height as emulated screen, then compute the width with a rule of 3, and round it to the next 16 multiple. Hey, easy math ! ask your AI if you can't do that.)
 
-Make sure you have the latest version of P96 installed, as some issues with resolution creation were fixed in later versions.
-Also note there are P96 versions on Aminet , and that individual Computer sells excellent revised versions.
+After 2 years of huge disappointments with the work of the company that updates the "retargetable graphics library", we don't recommend anymore that you install the so-said "currently-supported" closed source paid version, as numberous new bugs appeared updates after updates, and absolutely no corrections of the bugs we reported happened (we were laughed at). If you are a fan of microsoft like many people, and are already used to sabotaged software, give a try. Of course an opensource equivalent would have been corrected very fast.
+ Anyway, it doesn't matter much: like 99% of the fast rtg based Amigas today, you may be using either cafeineOS or amikit, and your rtg version is probably already the best possible. Just don't fall in the same trap as me.
 
 ![Image of P96 screen mode tool](guideimg/p96prefs.png)
 
