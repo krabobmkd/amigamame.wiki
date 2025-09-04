@@ -284,7 +284,8 @@ Mame will then be able to choose those new modes after reboot.
 
 (For a 5/4 screen or other screen ratio, consider a missing resolution should have same height as emulated screen, then compute the width with a rule of 3, and round it to the next 16 multiple. Hey, easy math ! ask your AI if you can't do that.)
 
-After huge disappointments with the evolution of the "retargetable graphics library", we don't recommend anymore that you install the currently supported version, as numberous new bugs appeared updates after updates, and absolutely no corrections of the bugs we reported happened. Anyway, it doesn't matter much as you may be using either cafeineOS or amikit, your version is probably already the best possible. 
+About the retargetable library version:
+We don't recommend that you install the last supported version, as numberous new bugs appeared on recent ones, with no corrections of the bugs we reported. Anyway, it doesn't matter much as you may be using either cafeineOS or amikit, your version is probably already the best possible, and workarounds has been found for most problems.
 
 ![Image of P96 screen mode tool](guideimg/p96prefs.png)
 
