@@ -230,7 +230,7 @@ Then any MIDI device with 5-pin DIN "MIDI OUT" can be plugged to the "MIDI IN" p
 
 
 Then there's a big difference with CD32 pads or mouses: buttons and sliders will not be mapped as default controller for a given player,
-the mapping has to be done explicitly during game the usual way: press P for pause, then TAB to reach ingame menu, then use the "Input For This Game" or "General Inputs", to map your keys as buttons, and sliders as analog inputs.
+the mapping has to be done explicitly during game the usual way: press P for pause, then TAB to reach ingame menu, then use the "Input For This Game" or "General Inputs", to map your keys as buttons, and sliders as analog inputs. press esc and P to return to game. These settings are saved in user dir.
 
 
 A menu in control panel allow you to decide if something keys looking like a keyboard (chan0-1-2) will be used as buttons, or mapped as if the whole keyboard notes were a single analog input. I personnaly use this with a Theremin and a sonuus G2M guitar-to-MIDI converter, so the notes of the theremin gives the X axis.
