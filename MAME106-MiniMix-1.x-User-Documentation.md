@@ -14,6 +14,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Controllers Panel](#controllers-panel)
 * [Winning more buttons on parallel port joystick extensions](#winning-more-buttons-on-parallel-port-joystick-extensions)
 * [Amiga proportional Joysticks and other potentiometer based controllers](#amiga-proportional-joysticks-and-analog-controllers)
+* [Using MIDI IN instruments and devices as game controllers](#using-midi-in-instruments-and-devices-as-game-controllers)
 * [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
@@ -220,6 +221,19 @@ Important note: in MAME you can use a digital joystick for an emulated analog in
 
  To finish, note "Amiga Analog controllers" have no pins in common with classic joysticks, ports are reconfigured with different circuitry when used. 
 
+###  Using MIDI IN instruments and devices as game controllers
+
+
+ Since version r1.7, it is possible to use any MIDI device, intended for music, as game controller.
+On Amiga classic you usually use a serial port adapter to have MIDI IN/OUT ports. You will also need to install some version of camd.library.
+Then any MIDI device with 5-pin DIN "MIDI OUT" can be plugged to the "MIDI IN" port of the Amiga. Keyboards, Button matrix pads, or anything that sends "NoteOn/NoteOff" signals, can be mapped as game controller button. If a device has slider controls or digital potentiometers, it will be mapped to MAME "Abstract Analog controls".
+
+
+Then there's a big difference with CD32 pads or mouses: buttons and sliders will not be mapped as default controller for a given player,
+the mapping has to be done explicitly during game the usual way: press P for pause, then TAB to reach ingame menu, then use the "Input For This Game" or "General Inputs", to map your keys as buttons, and sliders as analog inputs.
+
+
+A menu in control panel allow you to decide if something keys looking like a keyboard (chan0-1-2) will be used as buttons, or mapped as if the whole keyboard notes were a single analog input. I personnaly use this with a Theremin and a sonuus G2M guitar-to-MIDI converter, so the notes of the theremin gives the X axis.
 
 
 ## Controllers Panel Examples
