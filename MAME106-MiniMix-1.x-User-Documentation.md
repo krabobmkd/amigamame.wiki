@@ -13,7 +13,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
 * [Winning more buttons on parallel port joystick extensions](#winning-more-buttons-on-parallel-port-joystick-extensions)
-* [Amiga proportional Joysticks and other potentiometer based controllers](#amiga-proportional-joysticks-and-other-potentiometer-based-controllers)
+* [Amiga proportional Joysticks and other potentiometer based controllers](#amiga-proportional-joysticks-and-analog-controllers)
 * [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
 
@@ -192,7 +192,7 @@ so all produced parallel port extensions you'll find support only 1 button per j
  They have each to be soldered with pin 9 of each DB9 ports output , which is the pin for second button".
  ![Image of Parallel Port Pins to Solder](guideimg/parportBt2.gif)
 
-###  Amiga proportional Joysticks and other potentiometer based controllers
+###  Amiga proportional Joysticks and analog controllers
 
  Since version r1.6, Amiga analog controllers are supported, on joystick DB9 port 2 only (for the moment, port1 is also possible). You have to select "Proportional Joystick", or "C64/Atari Paddles" in the controller type list, for port2, in the MUI control panel. The difference between the 2 is just the X and Y axis are inverted. So you may try one or another for a given device. Also, some devices need to have their axis direction inverted, there are checkboxes for this in the control panel.
 
@@ -201,6 +201,7 @@ so all produced parallel port extensions you'll find support only 1 button per j
 
  Supported analog devices are:
 - a few legit Flight simulator looking joysticks were produced, using potentiometers, around 1988. So rare a few photo exists.
+- The Excellent Atari 8Bit version of the Beeshu "Zoomer" yoke in analog mode will work perfectly with 2 axis, has 2 buttons, and is not rare.
 - C64 Paddles (the thing with 2 big separated rotating knobs) and Atari 8Bits Paddles (same thing), and actually any Atari 8Bit potentiometer based controller are supported and ultra common and easy to find.
 - 1990 era PC Gaming flight simulator joystick, or other controller using "DB15 PC gameport" with analog pins can be supported with a simple adapter cable like described here (french page): http://obligement.free.fr/articles/utiliser_manette_pc_amiga.php . These contollers are also ultra common, cheap, and easy to find.
 
