@@ -12,7 +12,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Display Configuration for Vector Games](#display-configuration-for-vector-games)
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
-* [Winning more buttons on parallel port joystick extensions](#winning-more-buttons-on-parallel-port-joystick-extensions)
+* [More buttons on parallel port joystick extension](#more-buttons-on-parallel-port-joystick-extension)
 * [Amiga proportional Joysticks and analog controllers](#amiga-proportional-joysticks-and-analog-controllers)
 * [Using MIDI IN instruments and devices as game controllers](#using-midi-in-instruments-and-devices-as-game-controllers)
 * [Controllers Panel Examples](#controllers-panel-examples)
@@ -183,7 +183,7 @@ You can use them with port noted "Pr Port3" and "Pr Port4".
 Such devices are always produced and can be found at your favorite Amiga store. But it allows only one button joysticks in that case.
  Remember You can always use MAME's internal configuration to eventually redirect both port buttons for the same player.
 
-###  Winning more buttons on parallel port joystick extensions.
+###  More buttons on parallel port joystick extension
 
  As said, commodore officially supported joystick 3 & 4, and defined which joystick pin would correspond to which parallel port pin,
 so all produced parallel port extensions you'll find support only 1 button per joystick. 
