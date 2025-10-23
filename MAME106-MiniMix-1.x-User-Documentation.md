@@ -13,7 +13,7 @@ The licence is GPL, sources at https://github.com/krabobmkd/amigamame.
 * [Audio Configuration Panel](#audio-configuration-panel)
 * [Controllers Panel](#controllers-panel)
 * [Winning more buttons on parallel port joystick extensions](#winning-more-buttons-on-parallel-port-joystick-extensions)
-* [Amiga proportional Joysticks and other potentiometer based controllers](#amiga-proportional-joysticks-and-analog-controllers)
+* [Amiga proportional Joysticks and analog controllers](#amiga-proportional-joysticks-and-analog-controllers)
 * [Using MIDI IN instruments and devices as game controllers](#using-midi-in-instruments-and-devices-as-game-controllers)
 * [Controllers Panel Examples](#controllers-panel-examples)
 * [Miscellaneous Configuration](#miscellaneous-configuration)
