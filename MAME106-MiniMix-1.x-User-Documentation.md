@@ -140,7 +140,8 @@ Additionally, Sega Master System pads with 2 buttons will also be OK on Port1 an
 Mame106 MiniMix allows 1 to 4 simultaneous players and makes a point to adapts a variety of Amiga controllers to specifics arcade controllers. 
 A very configurable matrix can decide to which player and with which hardware a port will be used: 
  - If a game allow 3 players, you can just select Player1, Player2, Player3 for 3 joysticks, it should be pre-configured.
- - *New for r1.7c:* If you select "Abstract Keys" instead, that joystick buttons and directions will need to be configured explicitly during game with tab key menu General Input/This Game Input. That way you can configure additional buttons to a player, or for coins/start, or anything.
+ - *New for r1.7c:* If you select "Abstract Keys" instead, that joystick buttons and directions will need to be configured explicitly during game with tab key menu "General Input"/"This Game Input". That way you can configure additional buttons to a player, or for coins/start, or anything.
+
 That configuration matrix allow pre-configured joysticks and mouses, but it then can be modified during game with tab key menu General Input/This Game Input. In all cases, current key settings are saved in user/main.cfg for the general inputs, and user/thatrom.cfg for configuration per game. If any input configuration is stuck, deleting one one these files may help.
      
  **Note:** The default configuration works well with both mouse and joystick for Player1 because Mame see the mouse as the Analog Controller which is different than joyticks or pads. Declaring more than one joystick to the same player will not work and one port will "steal" the controls of the other port in that case. Just redirect one hardware port to a player, and consider mouses can then be added. (This is true for the current version, it may evolve so many joyticks stands for the same player).
